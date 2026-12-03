@@ -995,14 +995,24 @@ button,input{font:inherit;color:inherit}
   const FULL = 112;
   function fitWord() {
     if (!wm) return;
-    letters.forEach((s) => { s.style.width = ""; s.style.fontVariationSettings = `"wdth" ${FULL}`; });
-    wm.style.fontSize = "100px";
+    // Measure on an invisible copy. The entrance animation narrows the real letters while it runs, and the
+    // web font often finishes loading mid-animation, so measuring the real letters then makes the word too big.
     const avail = wm.clientWidth;
+    const probe = wm.cloneNode(true);
+    probe.setAttribute("aria-hidden", "true");
+    probe.style.cssText = `position:absolute;left:0;top:0;visibility:hidden;pointer-events:none;font-size:100px;width:${avail}px`;
+    wm.parentNode.appendChild(probe);
+    const ps = $$("span", probe);
+    ps.forEach((s) => { s.style.width = ""; s.style.fontVariationSettings = `"wdth" ${FULL}`; });
     let sum = 0;
-    letters.forEach((s) => (sum += s.getBoundingClientRect().width));
-    if (!sum || !avail) return;
-    wm.style.fontSize = Math.min((100 * avail * 0.94) / sum, 420) + "px";
-    letters.forEach((s) => { s.style.width = s.getBoundingClientRect().width + "px"; s.style.fontVariationSettings = ""; });
+    ps.forEach((s) => (sum += s.getBoundingClientRect().width));
+    if (!sum || !avail) { probe.remove(); return; }
+    const size = Math.min((100 * avail * 0.94) / sum, 420);
+    probe.style.fontSize = size + "px";
+    const widths = ps.map((s) => s.getBoundingClientRect().width);
+    probe.remove();
+    wm.style.fontSize = size + "px";
+    letters.forEach((s, i) => { s.style.width = widths[i] + "px"; s.style.fontVariationSettings = ""; });
   }
   function assemble() {
     if (reduce || !letters[0] || !letters[0].animate) return;
