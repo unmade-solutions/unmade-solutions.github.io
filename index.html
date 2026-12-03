@@ -935,7 +935,7 @@ button,input{font:inherit;color:inherit}
     <div class="foot-row">
       <span>© 2026 Unmade · Websites, software and AI · Bengaluru</span>
       <nav aria-label="Footer">
-        <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#build">How we build</a><a href="#team">Team</a><a href="#contact">Contact</a>
+        <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#build">How we build</a><a href="#team">Team</a><a href="#contact">Contact</a><a href="team/" rel="nofollow">Team sign-in</a>
       </nav>
     </div>
   </div>
@@ -1226,5 +1226,21 @@ button,input{font:inherit;color:inherit}
 })();
 </script>
 <!--artifact:end-->
+<script>
+  // Team switch: appears only on a device that has signed in on the team page. This page holds nothing else about it.
+  addEventListener("DOMContentLoaded", () => {
+    let on = false;
+    try { on = !!(localStorage.getItem("unmade-team") || sessionStorage.getItem("unmade-team")); } catch {}
+    if (!on || document.getElementById("unmade-switch")) return;
+    const st = document.createElement("style");
+    st.textContent = '#unmade-switch{position:fixed;left:16px;bottom:16px;z-index:2147483000;display:flex;gap:2px;padding:3px;border-radius:999px;background:#111;box-shadow:0 6px 24px rgba(0,0,0,.28);font:600 12px/1 "IBM Plex Mono",ui-monospace,Consolas,monospace;letter-spacing:.03em}#unmade-switch a{display:block;padding:9px 14px;border-radius:999px;color:#c9c9c9;text-decoration:none;transition:background .2s,color .2s}#unmade-switch a[aria-current]{background:#fff;color:#111}#unmade-switch a:not([aria-current]):hover{color:#fff}#unmade-switch a:focus-visible{outline:2px solid #fff;outline-offset:2px}@media print{#unmade-switch{display:none}}';
+    const nav = document.createElement("nav");
+    nav.id = "unmade-switch";
+    nav.setAttribute("aria-label", "Switch between the public site and the team view");
+    nav.innerHTML = '<a href="./" aria-current="page">Public</a><a href="team/">Team</a>';
+    document.head.append(st);
+    document.body.append(nav);
+  });
+</script>
 </body>
 </html>
