@@ -15,9 +15,9 @@ Everything is in one file, `index.html`: the words, prices, colours and animatio
 | To change | Search `index.html` for |
 |---|---|
 | WhatsApp, email and booking buttons | `const CONTACT` |
-| A price | the price itself, for example `39,999` |
-| Services | `SERVICES` |
-| Launch packages | `PRICING` |
+| A price, or what we sell | `EDIT PRICES HERE`. One list holds the store, every add-on, software and ads service. `once` is the one-time price, `month` is the monthly fee. |
+| What the store includes | `bc-list` |
+| The ready plans (the round buttons) | `const PRESETS` |
 | Team | `TEAM` |
 | Questions and answers | `FAQ` |
 

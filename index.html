@@ -7,7 +7,7 @@
 <!--artifact:start-->
 <title>Unmade</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Unmade is a studio in Bengaluru that builds websites of every kind, custom software and web apps, and AI automation. Clear prices, fixed scope.">
+<meta name="description" content="Unmade is a studio in Bengaluru. We build complete online stores from ₹5 lakh, software to run your business, and we run your ads. Fixed scope, clear prices.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -113,7 +113,7 @@ button,input{font:inherit;color:inherit}
 .wordmark{display:flex;justify-content:space-between;margin:0 0 clamp(18px,3vw,40px);font-family:var(--f-display);font-weight:850;font-size:clamp(80px,20vw,320px);line-height:.8;letter-spacing:0;text-transform:uppercase;color:var(--ink);white-space:nowrap;user-select:none}
 .wordmark span{display:block;flex:none;text-align:center;font-variation-settings:"wdth" 112;transition:font-variation-settings .45s var(--ease),color .45s;will-change:font-variation-settings}
 .wordmark span.on{color:var(--forest)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(32px,5vw,80px);align-items:start}
 @media (max-width:980px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 .hero-copy{display:grid;gap:26px;min-width:0}
 .thesis{margin:0;font-family:var(--f-display);font-weight:780;font-variation-settings:"wdth" 82;font-size:clamp(36px,4.8vw,70px);line-height:.98;letter-spacing:-.01em;text-wrap:balance}
@@ -199,7 +199,7 @@ button,input{font:inherit;color:inherit}
 @keyframes blink{0%,100%{opacity:.3}50%{opacity:1}}
 .scr.on .c-msgs p{animation:pop .5s var(--ease) both}
 .scr.on .c-msgs p:nth-child(2){animation-delay:.7s}.scr.on .c-msgs p:nth-child(3){animation-delay:1.5s}.scr.on .c-msgs p:nth-child(4){animation-delay:2.1s}
-.b-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.b-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
 .b-tabs button{position:relative;border:1px solid var(--rule);background:var(--paper);padding:11px 10px 13px;font:600 13.5px/1.15 var(--f-body);cursor:pointer;text-align:left;overflow:hidden;color:var(--ink-2);border-radius:2px;transition:border-color .25s,color .25s}
 .b-tabs button small{display:block;margin-top:3px;font:400 11px/1.2 var(--f-mono);color:var(--ink-3)}
 .b-tabs button:hover{border-color:var(--ink)}
@@ -208,7 +208,7 @@ button,input{font:inherit;color:inherit}
 .b-tabs button[aria-selected="true"]::after{width:100%}
 .b-tabs.auto button[aria-selected="true"]::after{animation:fillbar 4.6s linear both}
 @keyframes fillbar{from{width:0}to{width:100%}}
-@media (max-width:560px){.b-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.b-tabs button small{display:none}}
 .demo-cap{margin:0;font:500 11.5px/1.4 var(--f-mono);letter-spacing:.04em;color:var(--ink-2)}
 
 /* marquee */
@@ -255,57 +255,112 @@ button,input{font:inherit;color:inherit}
 .card footer .tiers b{font-size:12.5px;color:var(--ink)}
 
 /* pricing */
+/* plan: one base card, tap-to-add tiles, and a price bar that follows you */
 .plan{background:var(--paper-2);border-block:1px solid var(--rule)}
-.pl-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:clamp(20px,3vw,40px);align-items:start}
-@media (max-width:980px){.pl-grid{grid-template-columns:minmax(0,1fr)}}
-.pl-step{padding-block:clamp(20px,2.6vw,32px);border-top:1.5px solid var(--ink)}
-.pl-step:first-child{padding-top:0;border-top:0}
-.pl-h{display:flex;gap:14px;align-items:flex-start;margin-bottom:16px}
-.pl-n{flex:none;display:grid;place-items:center;width:34px;height:34px;background:var(--ink);color:var(--paper);font:700 15px/1 var(--f-mono)}
-.pl-h h3{margin:0;font:800 clamp(26px,2.8vw,38px)/.95 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
-.pl-h p{margin:6px 0 0;color:var(--ink-2);max-width:60ch}
-.base,.opt{background:var(--paper);border:1.5px solid var(--rule);transition:border-color .25s,box-shadow .25s}
-.base.on,.opt.on{border-color:var(--forest);box-shadow:inset 4px 0 0 var(--forest)}
-.base{padding:clamp(16px,2vw,24px)}
-.base-top,.opt-top{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:6px 14px;align-items:start;cursor:pointer}
-.base-top input,.opt-top input{width:20px;height:20px;margin:3px 0 0;accent-color:var(--forest);cursor:pointer}
-.base-name{display:block;font:800 clamp(22px,2.2vw,30px)/1 var(--f-display);font-variation-settings:"wdth" 80;text-transform:uppercase}
-.base-top small,.opt-txt small{display:block;margin-top:6px;color:var(--ink-2);font-size:14px;line-height:1.45}
-.pr{text-align:right;display:grid;gap:4px;justify-items:end}
-.pr b{font:600 17px/1.1 var(--f-mono);white-space:nowrap}
-.pr small{font:400 12px/1.3 var(--f-mono);color:var(--ink-2);white-space:nowrap}
-.base .pr b{font-size:clamp(20px,2vw,26px)}
-.base-list{list-style:none;margin:18px 0 0;padding:16px 0 0 36px;border-top:1px dashed var(--rule);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
-.base-list li{display:grid;grid-template-columns:12px minmax(0,1fr);gap:8px;font-size:15px;line-height:1.4}
-.base-list li::before{content:"";width:6px;height:6px;margin-top:.5em;background:var(--forest)}
-.upkeep{display:block;margin:16px 0 0 36px;font:400 13px/1.5 var(--f-mono);color:var(--ink-2)}
-.upkeep b{color:var(--ink);font-weight:600}
-.opts{list-style:none;margin:0;padding:0;display:grid;gap:8px}
-.opt{padding:14px 16px}
-.opt-txt b{font:700 17px/1.25 var(--f-body)}
-.qty{margin:12px 0 0 36px}
-.qty label{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 var(--f-mono);color:var(--ink-2)}
-.qty input{width:110px;padding:8px 10px;border:1.5px solid var(--ink);background:var(--paper);font:600 15px/1 var(--f-mono);color:var(--ink)}
-@media (max-width:640px){.base-top,.opt-top{grid-template-columns:22px minmax(0,1fr)}.pr{grid-column:2;text-align:left;justify-items:start}.base-list{grid-template-columns:minmax(0,1fr);padding-left:0}.upkeep,.qty{margin-left:0}}
-.pl-sum{position:sticky;top:96px}
-@media (max-width:980px){.pl-sum{position:static}}
-.sum-box{background:var(--ink);color:var(--paper);padding:22px;display:grid;gap:14px}
-.sum-box h3{margin:0;font:800 30px/1 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
-.sum-list{list-style:none;margin:0;padding:0;display:grid;gap:8px;max-height:300px;overflow:auto}
-.sum-list li{display:flex;justify-content:space-between;gap:12px;font-size:14px;line-height:1.35;border-bottom:1px solid color-mix(in srgb,var(--paper) 18%,transparent);padding-bottom:8px}
-.sum-list li b{font:500 13px/1.35 var(--f-mono);white-space:nowrap}
-.sum-list li.none{color:color-mix(in srgb,var(--paper) 65%,transparent);border:0}
-.sum-tot{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.sum-tot span{display:grid;gap:4px}
-.sum-tot small{font:500 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:color-mix(in srgb,var(--paper) 65%,transparent)}
-.sum-tot b{font:600 clamp(20px,2vw,24px)/1.1 var(--f-mono)}
-.sum-note{margin:0;font:400 12px/1.5 var(--f-mono);color:color-mix(in srgb,var(--paper) 70%,transparent)}
-.sum-box .btn{width:100%;justify-content:center}
-.sum-box .btn-solid{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
-.sum-box .btn:not(.btn-solid){color:var(--paper);border-color:color-mix(in srgb,var(--paper) 45%,transparent);background:transparent}
-.subhead{display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between;align-items:end;margin-bottom:18px}
-.subhead h3{margin:0;font:800 clamp(28px,3.2vw,44px)/.95 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
-.subhead p{margin:0;color:var(--ink-2);max-width:56ch}
+.presets{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;margin-bottom:clamp(28px,4vw,48px)}
+.presets p{margin:0;font:700 clamp(17px,1.6vw,20px)/1.2 var(--f-body)}
+.presets .chips{display:flex;flex-wrap:wrap;gap:8px}
+.preset{border:1.5px solid var(--ink);background:var(--paper);padding:11px 16px;font:600 14.5px/1 var(--f-body);cursor:pointer;border-radius:999px;transition:background .25s,color .25s,border-color .25s,transform .25s var(--ease)}
+.preset:hover{background:var(--ink);color:var(--paper)}
+.preset:active{transform:scale(.97)}
+.preset[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.step{padding-block:clamp(28px,3.6vw,52px);border-top:1.5px solid var(--ink);scroll-margin-top:84px}
+.step-h{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;margin-bottom:clamp(18px,2.4vw,28px)}
+.step-n{grid-row:1/3;display:grid;place-items:center;width:46px;height:46px;background:var(--ink);color:var(--paper);font:700 18px/1 var(--f-mono)}
+.step-h h3{margin:0;align-self:end;font:800 clamp(30px,3.6vw,52px)/.92 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
+.step-h p{margin:0;grid-column:2;color:var(--ink-2);max-width:66ch}
+.step-foot{margin:12px 0 0;font:400 13px/1.5 var(--f-mono);color:var(--ink-2)}
+.basecard{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);background:var(--deep);color:var(--on-deep)}
+.basecard:not(.on) .bc-r,.basecard:not(.on) .bc-name,.basecard:not(.on) .bc-sub,.basecard:not(.on) .bc-price{opacity:.5}
+.bc-l,.bc-r{display:grid;gap:16px;align-content:start;padding:clamp(22px,3vw,44px);transition:opacity .3s}
+.bc-l{border-right:1px solid var(--deep-rule)}
+.bc-r{background:var(--deep-panel)}
+.bc-tag{font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.bc-name{margin:0;font:800 clamp(34px,4.2vw,62px)/.9 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
+.bc-sub{margin:0;color:var(--on-deep-2);max-width:38ch}
+.bc-price{margin:6px 0 0;display:grid;gap:8px}
+.bc-price b{font:600 clamp(44px,5.6vw,84px)/.95 var(--f-mono);letter-spacing:-.04em}
+.bc-price span{font:400 13.5px/1.4 var(--f-mono);color:var(--on-deep-2)}
+.bc-btn{justify-self:start;margin-top:6px;min-height:50px;padding:0 22px;border:1.5px solid var(--mint);background:var(--mint);color:var(--deep);font:700 15px/1 var(--f-body);cursor:pointer;border-radius:2px;transition:background .25s,color .25s}
+.bc-btn[aria-pressed="false"]{background:transparent;color:var(--mint)}
+.bc-btn .off-t,.bc-btn[aria-pressed="false"] .on-t{display:none}
+.bc-btn[aria-pressed="false"] .off-t{display:inline}
+.bc-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px 24px}
+.bc-list li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:8px;font-size:15.5px;line-height:1.4}
+.bc-list li::before{content:"";width:10px;height:6px;margin-top:.42em;border-left:2px solid var(--mint);border-bottom:2px solid var(--mint);transform:rotate(-45deg)}
+.bc-care{margin:6px 0 0;padding-top:14px;border-top:1px solid var(--deep-rule);font-size:14px;line-height:1.5;color:var(--on-deep-2)}
+.bc-care b{color:var(--on-deep);font-weight:600}
+@media (max-width:860px){.basecard{grid-template-columns:minmax(0,1fr)}.bc-l{border-right:0;border-bottom:1px solid var(--deep-rule)}}
+@media (max-width:520px){.bc-list{grid-template-columns:minmax(0,1fr)}}
+.tiles{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.tile{display:flex;flex-direction:column;min-width:0;background:var(--paper);border:1.5px solid var(--rule);transition:border-color .25s,background .25s,transform .45s var(--ease),box-shadow .45s var(--ease)}
+.tile:hover{border-color:var(--ink);transform:translateY(-3px);box-shadow:0 22px 44px -30px color-mix(in srgb,var(--ink) 55%,transparent)}
+.tile.on{border-color:var(--forest);background:color-mix(in srgb,var(--forest) 8%,var(--paper));box-shadow:inset 0 0 0 1.5px var(--forest)}
+.tile-main{flex:1;display:flex;flex-direction:column;gap:10px;width:100%;padding:20px;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.t-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.t-ic{display:grid;place-items:center;width:44px;height:44px;background:var(--paper-2);border:1px solid var(--rule);transition:background .25s,color .25s,border-color .25s}
+.t-ic svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile.on .t-ic{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.t-add{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:0 14px;border:1.5px solid var(--ink);border-radius:999px;font:600 13px/1 var(--f-body);transition:background .25s,color .25s,border-color .25s}
+.t-add::before{content:"+";font:600 16px/1 var(--f-mono)}
+.t-add::after{content:"Add"}
+.tile.on .t-add{background:var(--forest);border-color:var(--forest);color:var(--forest-ink)}
+.tile.on .t-add::before{content:"✓";font-size:13px}
+.tile.on .t-add::after{content:"Added"}
+.t-name{font:800 clamp(22px,2vw,26px)/1 var(--f-display);font-variation-settings:"wdth" 82;text-transform:uppercase}
+.t-what{color:var(--ink-2);font-size:15px;line-height:1.45}
+.t-price{margin-top:auto;padding-top:14px;border-top:1px dashed var(--rule);display:grid;gap:6px}
+.t-price b{font:600 clamp(22px,2vw,26px)/1.05 var(--f-mono);letter-spacing:-.02em}
+.t-price b small{font:500 12.5px/1 var(--f-mono);letter-spacing:0;color:var(--ink-2)}
+.t-price span{font:400 12.5px/1.35 var(--f-mono);color:var(--ink-2)}
+.t-qty{display:flex;align-items:center;gap:10px;padding:0 20px 18px}
+.t-qty button{width:38px;height:38px;border:1.5px solid var(--ink);background:var(--paper);font:600 18px/1 var(--f-mono);cursor:pointer;border-radius:2px;transition:background .2s,color .2s}
+.t-qty button:hover{background:var(--ink);color:var(--paper)}
+.t-qty output{flex:1;display:grid;gap:4px;text-align:center;font:400 12px/1.2 var(--f-mono);color:var(--ink-2)}
+.t-qty output b{font:600 14px/1.2 var(--f-mono);color:var(--ink)}
+.other{margin-top:clamp(8px,2vw,20px);border-block:1.5px solid var(--ink)}
+.other summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:minmax(0,1fr) 28px;gap:4px 16px;align-items:center;padding:20px 0;font:700 clamp(18px,1.8vw,21px)/1.3 var(--f-body);letter-spacing:-.01em}
+.other summary::-webkit-details-marker{display:none}
+.other summary span{grid-column:1;font:400 14.5px/1.4 var(--f-body);letter-spacing:0;color:var(--ink-2)}
+.other summary i{grid-column:2;grid-row:1/3;width:28px;height:28px;border:1.5px solid var(--ink);position:relative;transition:background .3s}
+.other summary i::before,.other summary i::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.5px;background:currentColor;transform:translate(-50%,-50%)}
+.other summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .4s var(--ease)}
+.other[open] summary i{background:var(--ink);color:var(--paper)}
+.other[open] summary i::after{transform:translate(-50%,-50%) rotate(0deg)}
+.other .rc-list{border-top:1px solid var(--rule)}
+.other .fine{margin-bottom:20px}
+.planbar{position:fixed;inset:auto 0 0 0;z-index:24;background:var(--deep);color:var(--on-deep);border-top:1px solid var(--deep-rule);box-shadow:0 -18px 40px -24px rgba(0,0,0,.55);transform:translateY(110%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s .5s;padding-bottom:env(safe-area-inset-bottom,0px)}
+.planbar.show{transform:none;visibility:visible;transition:transform .5s var(--ease)}
+.pb-in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px 28px;align-items:center;padding-block:12px}
+.pb-toggle{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border:1px solid var(--deep-rule);background:var(--deep-panel);color:inherit;font:700 15px/1 var(--f-body);cursor:pointer;border-radius:2px}
+.pb-toggle span{font:500 12px/1 var(--f-mono);color:var(--on-deep-2)}
+.pb-toggle i{width:8px;height:8px;border-left:2px solid currentColor;border-top:2px solid currentColor;transform:translateY(2px) rotate(45deg);transition:transform .3s}
+.pb-toggle[aria-expanded="true"] i{transform:translateY(-2px) rotate(225deg)}
+.pb-tot{display:flex;gap:clamp(16px,3vw,40px);justify-content:flex-end}
+.pb-tot span{display:grid;gap:5px;text-align:right}
+.pb-tot small{font:500 10.5px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--on-deep-2)}
+.pb-tot b{font:600 clamp(17px,2vw,26px)/1 var(--f-mono);letter-spacing:-.02em;white-space:nowrap}
+.pb-send{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 22px;border:0;background:var(--mint);color:var(--deep);font:700 15px/1 var(--f-body);cursor:pointer;border-radius:2px;transition:filter .2s,transform .2s}
+.pb-send:hover{filter:brightness(1.08)}
+.pb-send:active{transform:scale(.98)}
+.pb-send svg{width:18px;height:18px}
+.pb-panel{position:absolute;inset:auto 0 100% 0;background:var(--deep-panel);border-top:1px solid var(--deep-rule);max-height:min(56vh,440px);overflow:auto;padding-block:14px 16px}
+.pb-list{list-style:none;margin:0;padding:0;display:grid}
+.pb-list li{display:grid;grid-template-columns:minmax(0,1fr) auto 34px;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid var(--deep-rule);font-size:15px}
+.pb-list .amt{font:400 12.5px/1.45 var(--f-mono);text-align:right;color:var(--on-deep-2)}
+.pb-list .amt b{display:block;font-weight:600;font-size:14px;color:var(--on-deep)}
+.pb-list button{width:34px;height:34px;border:1px solid var(--deep-rule);background:none;color:inherit;cursor:pointer;font:500 18px/1 var(--f-mono);border-radius:2px;transition:background .2s,color .2s}
+.pb-list button:hover{background:var(--on-deep);color:var(--deep)}
+.pb-list .none{grid-template-columns:minmax(0,1fr);color:var(--on-deep-2)}
+.pb-note{margin:12px 0 0;font:400 12.5px/1.5 var(--f-mono);color:var(--on-deep-2)}
+@media (max-width:720px){.pb-in{grid-template-columns:auto minmax(0,1fr);padding-block:10px}.pb-send{grid-column:1/-1;justify-content:center}.pb-toggle{min-height:44px;padding:0 12px}.pb-toggle span{display:none}.pb-tot small{font-size:9.5px}}
+html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
+/* hero facts */
+.facts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.facts li{display:grid;gap:6px;align-content:start;padding:14px 14px 0 0}
+.facts li+li{padding-left:14px;border-left:1px solid var(--rule)}
+.facts b{font:600 clamp(16px,2vw,28px)/1 var(--f-mono);letter-spacing:-.02em;white-space:nowrap}
+.facts span{font-size:13.5px;line-height:1.35;color:var(--ink-2)}
 .runcosts{margin-top:clamp(48px,6vw,80px)}
 .rc-list{list-style:none;margin:0;padding:0;border-top:1.5px solid var(--ink)}
 .rc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:10px 32px;padding-block:20px;border-bottom:1px solid var(--rule);align-items:baseline}
@@ -481,9 +536,10 @@ button,input{font:inherit;color:inherit}
   <div class="wrap nav-in">
     <a class="brand" href="#top" aria-label="Unmade, back to top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-word">UNMADE</span></a>
     <nav class="nav-links" aria-label="Sections">
-      <a href="#pricing">What we offer</a>
-      <a href="#build">How we build</a>
-      <a href="#process">Process</a>
+      <a href="#base">The store</a>
+      <a href="#addons">Add-ons</a>
+      <a href="#software">Software</a>
+      <a href="#growth">Ads</a>
       <a href="#team">Team</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -497,34 +553,30 @@ button,input{font:inherit;color:inherit}
   <canvas class="hero-canvas" aria-hidden="true"></canvas>
   <div class="wrap">
     <div class="hero-top">
-      <span class="live"><i></i>Websites, software and AI · Bengaluru</span>
+      <span class="live"><i></i>Online stores, software and ads · Bengaluru</span>
       <span class="live">We reply the same day</span>
     </div>
     <h1 class="wordmark" id="hero-title" aria-label="Unmade"><span aria-hidden="true">U</span><span aria-hidden="true">N</span><span aria-hidden="true">M</span><span aria-hidden="true">A</span><span aria-hidden="true">D</span><span aria-hidden="true">E</span></h1>
     <div class="hero-grid">
       <div class="hero-copy">
-        <p class="thesis">Websites and software, <span>built pro grade.</span></p>
-        <p class="lead">We are a three-person studio. We build websites of every kind, custom software and web apps, and AI that takes repetitive work off your team. Clear prices, fixed scope, and you talk to the people who write the code.</p>
+        <p class="thesis">Your online store, <span>built end to end.</span></p>
+        <p class="lead">One fixed price: ₹5 lakh. We design it, build it and launch it in 6 to 8 weeks. Then add what you need: product listings, software to run the business, and ads that bring customers.</p>
         <div class="cta-row">
-          <a class="btn btn-solid magnetic" href="#contact" data-cta="whatsapp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5Z"/></svg>WhatsApp us</a>
-          <a class="btn magnetic" href="#pricing">Build your plan</a>
+          <a class="btn btn-solid magnetic" href="#pricing">Build your plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn magnetic" href="#contact" data-cta="whatsapp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5Z"/></svg>WhatsApp us</a>
         </div>
-        <div class="tools">
-          <span class="label">Built with</span>
-          <ul aria-label="Tools we build with"><li>Next.js</li><li>React</li><li>Shopify</li><li>Node.js</li><li>Python</li><li>PostgreSQL</li><li>Supabase</li><li>Claude</li><li>Gemini</li><li>WhatsApp API</li></ul>
-        </div>
+        <ul class="facts" aria-label="In short">
+          <li><b>₹5 lakh</b><span>fixed price for the full store</span></li>
+          <li><b>6–8 weeks</b><span>from first call to live</span></li>
+          <li><b>3 founders</b><span>design and build it themselves</span></li>
+        </ul>
       </div>
 
       <div class="demo" id="demo">
         <div class="browser" aria-label="Examples of what we build">
-          <div class="b-bar" aria-hidden="true"><i></i><i></i><i></i><span class="b-url" id="bUrl">yourbrand.in</span></div>
+          <div class="b-bar" aria-hidden="true"><i></i><i></i><i></i><span class="b-url" id="bUrl">shop.yourbrand.in</span></div>
           <div class="b-screens">
-            <div class="scr scr-site on" data-url="yourbrand.in" role="img" aria-label="A business website: navigation, headline, two buttons and three feature cards">
-              <div class="s-nav"><b>YOUR BRAND</b><span></span><span></span><span></span><em>Contact</em></div>
-              <div class="s-hero"><i class="l1"></i><i class="l2"></i><i class="l3"></i><div class="s-btns"><em></em><em class="o"></em></div></div>
-              <div class="s-cards"><i></i><i></i><i></i></div>
-            </div>
-            <div class="scr scr-store" data-url="shop.yourbrand.in" role="img" aria-label="An online store: a grid of products with prices and a shopping bag">
+            <div class="scr scr-store on" data-url="shop.yourbrand.in" role="img" aria-label="An online store: a grid of products with prices and a shopping bag">
               <div class="s-nav"><b>YOUR STORE</b><span></span><span></span><em>Bag<span class="bagct">2</span></em></div>
               <div class="s-grid">
                 <figure style="--c:var(--forest)"><i></i><figcaption>Core Tee<b>₹1,299</b></figcaption></figure>
@@ -555,10 +607,9 @@ button,input{font:inherit;color:inherit}
           </div>
         </div>
         <div class="b-tabs" role="tablist" aria-label="Kinds of projects">
-          <button type="button" role="tab" aria-selected="true" data-i="0">Websites<small>for any business</small></button>
-          <button type="button" role="tab" aria-selected="false" data-i="1">Online stores<small>Shopify or custom</small></button>
-          <button type="button" role="tab" aria-selected="false" data-i="2">Web apps<small>dashboards, SaaS</small></button>
-          <button type="button" role="tab" aria-selected="false" data-i="3">AI assistants<small>web and WhatsApp</small></button>
+          <button type="button" role="tab" aria-selected="true" data-i="0">Online store<small>built for your brand</small></button>
+          <button type="button" role="tab" aria-selected="false" data-i="1">Software<small>to run the business</small></button>
+          <button type="button" role="tab" aria-selected="false" data-i="2">AI assistant<small>web and WhatsApp</small></button>
         </div>
         <p class="demo-cap">Examples of the kinds of things we build. Names and numbers shown are placeholders.</p>
       </div>
@@ -569,89 +620,105 @@ button,input{font:inherit;color:inherit}
 <!-- MARQUEE -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Business websites</span><span>Online stores</span><span>Web apps</span><span>Dashboards</span><span>AI assistants</span><span>Automations</span><span>Integrations</span>
-    <span>Business websites</span><span>Online stores</span><span>Web apps</span><span>Dashboards</span><span>AI assistants</span><span>Automations</span><span>Integrations</span>
+    <span>Online stores</span><span>Product listings</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
+    <span>Online stores</span><span>Product listings</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
   </div>
 </div>
 
-<!-- PLAN: base + add-ons + software, with live totals -->
+<!-- PLAN: tap-to-add tiles (store, add-ons, software, ads) and a price bar -->
 <section class="sec plan" id="pricing" aria-labelledby="price-title">
   <div class="wrap">
     <div class="sec-head">
-      <span class="label">What we offer</span>
+      <span class="label">Build your plan</span>
       <div class="row">
-        <h2 class="h2" id="price-title">One base. <em>Add what you need.</em></h2>
-        <p class="lead">Start with a complete online store. Add only the extras you want, and any ready-made software. Every item shows its one-time price and its monthly upkeep, so you see the full cost before we start.</p>
+        <h2 class="h2" id="price-title">Start with the store. <em>Add what you need.</em></h2>
+        <p class="lead">Tap anything to add it. Your price sits at the bottom of the screen and updates as you go. No hidden costs.</p>
       </div>
     </div>
 
-    <div class="pl-grid">
-      <div class="pl-main">
-        <!-- 1. Base -->
-        <div class="pl-step">
-          <div class="pl-h"><span class="pl-n">1</span><div><h3>The base</h3><p>Everything a brand needs to sell online, end to end.</p></div></div>
-          <div class="base rv">
-            <label class="base-top"><input type="checkbox" data-item="base" checked>
-              <span><b class="base-name">Complete online store</b><small>Ready in 6–8 weeks · custom built, not a template</small></span>
-              <span class="pr"><b>₹5,00,000</b><small>+ ₹15,000/month upkeep</small></span>
-            </label>
-            <ul class="base-list">
-              <li>Custom design for your brand, made for phones first</li>
-              <li>Every page: home, collections, product, cart, checkout, account, order tracking, policies</li>
-              <li>Your first 100 products uploaded</li>
-              <li>UPI, cards, wallets and cash on delivery</li>
-              <li>Shipping partner connected, live tracking and GST invoices</li>
-              <li>Order emails and SMS to your customers</li>
-              <li>Admin panel for products, orders, stock and discount codes</li>
-              <li>Search, filters, reviews and wishlist</li>
-              <li>Google, Meta Pixel and search (SEO) set up</li>
-              <li>Fast, secure hosting in your own name</li>
-              <li>Training for your team and 30 days of free fixes</li>
-            </ul>
-            <span class="upkeep"><b>Upkeep covers:</b> updates, security, daily backups, uptime checks and up to 10 small changes a month.</span>
-          </div>
-        </div>
-
-        <!-- 2. Add-ons -->
-        <div class="pl-step">
-          <div class="pl-h"><span class="pl-n">2</span><div><h3>Add-ons</h3><p>Tick what you want. Change the numbers to fit your catalogue.</p></div></div>
-          <ul class="opts" id="addons"></ul>
-        </div>
-
-        <!-- 3. Software -->
-        <div class="pl-step">
-          <div class="pl-h"><span class="pl-n">3</span><div><h3>Ready-made software</h3><p>Tools to run the business, ready in 1–2 weeks. They work with our store or on their own, and we can change any of them to fit how you work.</p></div></div>
-          <ul class="opts" id="software"></ul>
-        </div>
-      </div>
-
-      <aside class="pl-sum" aria-labelledby="sum-h">
-        <div class="sum-box">
-          <h3 id="sum-h">Your plan</h3>
-          <ul class="sum-list" id="sumList"></ul>
-          <div class="sum-tot">
-            <span><small>One time</small><b id="sumOnce">₹0</b></span>
-            <span><small>Every month</small><b id="sumMonth">₹0</b></span>
-          </div>
-          <p class="sum-note">50% to start, the rest at launch. Monthly upkeep starts after launch. Prices exclude GST.</p>
-          <button class="btn btn-solid" type="button" id="sumSend">Send us this plan</button>
-          <button class="btn" type="button" id="sumCopy">Copy plan</button>
-        </div>
-      </aside>
+    <div class="presets">
+      <p>Short on time? Start from a ready plan.</p>
+      <div class="chips" id="presets" role="group" aria-label="Ready plans"></div>
     </div>
 
-    <div class="runcosts">
-      <div class="subhead"><h3>Paid to other companies</h3><p>A few costs go to other providers, not to us. You pay them directly and own the accounts.</p></div>
+    <!-- 1. The store -->
+    <div class="step" id="base">
+      <header class="step-h"><span class="step-n">1</span><h3>The store</h3><p>Your base. Everything a brand needs to sell online, done for you from start to finish.</p></header>
+      <article class="basecard on rv" data-tile="base">
+        <div class="bc-l">
+          <span class="bc-tag">The base</span>
+          <h4 class="bc-name">Complete online store</h4>
+          <p class="bc-sub">Designed and built for your brand, not from a template. Live in 6 to 8 weeks.</p>
+          <p class="bc-price"><b>₹5 lakh</b><span>one time · then ₹25,000 a month for care</span></p>
+          <button class="bc-btn" type="button" data-toggle="base" aria-pressed="true"><span class="on-t">✓ In your plan</span><span class="off-t">+ Add the store</span></button>
+        </div>
+        <div class="bc-r">
+          <span class="bc-tag">What you get</span>
+          <ul class="bc-list">
+            <li>Custom design, made for phones first</li>
+            <li>Every page, from home to checkout</li>
+            <li>Your first 100 products uploaded</li>
+            <li>UPI, cards, wallets and cash on delivery</li>
+            <li>Shipping, live tracking and GST invoices</li>
+            <li>Order emails and SMS to customers</li>
+            <li>Admin panel for orders, stock and coupons</li>
+            <li>Search, filters, reviews and wishlist</li>
+            <li>Google and Meta tracking, and SEO set up</li>
+            <li>Fast, secure hosting in your own name</li>
+            <li>Training for your team</li>
+            <li>30 days of free fixes after launch</li>
+          </ul>
+          <p class="bc-care"><b>Monthly care covers</b> updates, security, daily backups, uptime checks and up to 10 small changes a month.</p>
+        </div>
+      </article>
+      <p class="step-foot">Only want software or ads? Tap “In your plan” to take the store out.</p>
+    </div>
+
+    <!-- 2. Add-ons -->
+    <div class="step" id="addons">
+      <header class="step-h"><span class="step-n">2</span><h3>Add-ons</h3><p>Extras for your store. Take one, take all, or skip them.</p></header>
+      <ul class="tiles" data-group="addons"></ul>
+    </div>
+
+    <!-- 3. Software -->
+    <div class="step" id="software">
+      <header class="step-h"><span class="step-n">3</span><h3>Software</h3><p>Ready-made tools to run the business, set up in about 2 weeks. They work with our store or on their own, and we shape each one around how you work.</p></header>
+      <ul class="tiles" data-group="software"></ul>
+    </div>
+
+    <!-- 4. Ads -->
+    <div class="step" id="growth">
+      <header class="step-h"><span class="step-n">4</span><h3>Ads and growth</h3><p>We bring the customers too. Monthly services have a 3-month minimum.</p></header>
+      <ul class="tiles" data-group="growth"></ul>
+    </div>
+
+    <details class="other">
+      <summary>What else will I pay for?<span>A few fees go to other companies, not to us</span><i aria-hidden="true"></i></summary>
       <ul class="rc-list">
-        <li class="rc rv"><h4>Domain and hosting</h4><p>Your web address and the servers your store runs on.</p><span class="amt">About ₹3,000–₹15,000 a year</span></li>
-        <li class="rc rv"><h4>Payment gateway</h4><p>Razorpay, Cashfree or similar take a small cut of each online payment.</p><span class="amt">About 2% per payment</span></li>
-        <li class="rc rv"><h4>WhatsApp messages</h4><p>Meta charges for each business message on the official WhatsApp platform.</p><span class="amt">About ₹0.12–₹0.15 per order update · ₹0.86–₹1.09 per marketing message</span></li>
-        <li class="rc rv"><h4>AI usage</h4><p>The AI assistant pays the AI provider for each conversation.</p><span class="amt">Sized in your proposal from your expected chats</span></li>
+        <li class="rc"><h4>Domain and hosting</h4><p>Your web address and the servers your store runs on. You own the accounts.</p><span class="amt">About ₹3,000–₹15,000 a year</span></li>
+        <li class="rc"><h4>Payment gateway</h4><p>Razorpay, Cashfree or similar take a small cut of each online payment.</p><span class="amt">About 2% per payment</span></li>
+        <li class="rc"><h4>WhatsApp messages</h4><p>Meta charges for each business message on the official WhatsApp platform.</p><span class="amt">About ₹0.12–₹0.15 per order update · ₹0.86–₹1.09 per marketing message</span></li>
+        <li class="rc"><h4>AI usage</h4><p>The AI assistant pays the AI provider for each conversation.</p><span class="amt">Sized in your proposal from your expected chats</span></li>
+        <li class="rc"><h4>Ad budget</h4><p>What you spend on the ads themselves. It goes straight from you to Meta and Google.</p><span class="amt">You set it; we advise</span></li>
       </ul>
       <p class="fine">Typical 2026 rates in India. They change with each provider; your proposal lists the ones that apply to you.</p>
-    </div>
+    </details>
   </div>
 </section>
+
+<div class="planbar" id="planbar" role="region" aria-label="Your plan">
+  <div class="pb-panel" id="pbPanel" hidden>
+    <div class="wrap">
+      <ul class="pb-list" id="sumList"></ul>
+      <p class="pb-note">50% to start, the rest at launch. Monthly fees start after launch. Prices exclude GST.</p>
+    </div>
+  </div>
+  <div class="wrap pb-in">
+    <button class="pb-toggle" type="button" id="pbToggle" aria-expanded="false" aria-controls="pbPanel"><b>Your plan</b><span id="pbCount">1 item</span><i aria-hidden="true"></i></button>
+    <div class="pb-tot"><span><small>One time</small><b id="sumOnce">₹5,00,000</b></span><span><small>Every month</small><b id="sumMonth">₹25,000</b></span></div>
+    <button class="pb-send" type="button" id="sumSend">Send us this plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</div>
 
 <!-- HOW WE BUILD -->
 <section class="sec deep" id="build" aria-labelledby="build-title">
@@ -712,9 +779,9 @@ button,input{font:inherit;color:inherit}
           <li><b>Design</b><span>Screens you approve before we build</span></li>
           <li><b>Phones</b><span>Built for phones first, then bigger screens</span></li>
           <li><b>Tracking</b><span>Analytics set up so you can see what works</span></li>
-          <li><b>Care</b><span>An optional care plan from ₹4,999 a month</span></li>
+          <li><b>Care</b><span>Monthly care that keeps it fast, safe and up to date</span></li>
         </ul>
-        <a class="link-arrow" href="#pricing">See what we offer <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <a class="link-arrow" href="#pricing">Build your plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       </div>
     </div>
   </div>
@@ -778,14 +845,14 @@ button,input{font:inherit;color:inherit}
       <h2 class="h2" id="faq-title">Before <em>you ask.</em></h2>
     </div>
     <div class="qa">
-      <details open><summary>Do you only build online stores?<i aria-hidden="true"></i></summary><div class="ans"><p>No. The online store is our base offer. We also sell ready-made software, like inventory, listing and task managers, and build custom web apps, dashboards and AI tools.</p></div></details>
-      <details><summary>What's the difference between a website and a web app?<i aria-hidden="true"></i></summary><div class="ans"><p>A website shows information: who you are, what you sell, how to reach you. A web app is software people log into to do something: book, order, track stock or manage work. We build both, and many projects mix the two.</p></div></details>
-      <details><summary>How long does a project take?<i aria-hidden="true"></i></summary><div class="ans"><p>The base store takes 6–8 weeks. Ready-made software is ready in 1–2 weeks. Add-ons are done alongside the store. Your proposal gives a date for your project.</p></div></details>
-      <details><summary>How does payment work?<i aria-hidden="true"></i></summary><div class="ans"><p>Projects start with a 50% advance. Monthly services, such as care plans and WhatsApp automation, are billed each month.</p></div></details>
-      <details><summary>What will it cost to run each month?<i aria-hidden="true"></i></summary><div class="ans"><p>Every item in the plan above shows its monthly upkeep, and the plan adds it up for you. Fees paid to other companies, like hosting and payment gateways, are listed under the plan.</p></div></details>
-      <details><summary>What do you need from us to start?<i aria-hidden="true"></i></summary><div class="ans"><p>Your logo and brand files, the words and photos you already have (we can help with the rest), and access to accounts such as your domain, Shopify or seller panels.</p></div></details>
-      <details><summary>Can you fix a site or app we already have?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Send us the link and what's wrong. We'll tell you what is slowing it down or breaking, and what a fix costs, before any work starts.</p></div></details>
-      <details><summary>Can we start small?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Any software or add-on can be bought on its own, without the store. Product listing is ₹25 per product, and the first payout audit for marketplace sellers is free.</p></div></details>
+      <details open><summary>Why does the store cost ₹5 lakh?<i aria-hidden="true"></i></summary><div class="ans"><p>Because it is built for your brand, not made from a template. The price covers the design, every page, payments, shipping, your first 100 products, hosting set-up, training and the launch. The three founders do the work themselves.</p></div></details>
+      <details><summary>What do I pay every month?<i aria-hidden="true"></i></summary><div class="ans"><p>Care for the store is ₹25,000 a month. It covers updates, security, daily backups, uptime checks and up to 10 small changes. Each add-on and software shows its own monthly fee, and your plan adds them up for you.</p></div></details>
+      <details><summary>Can I take only software, or only ads?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Take the store out of your plan and pick what you need. Every software and service works without our store.</p></div></details>
+      <details><summary>How long does it take?<i aria-hidden="true"></i></summary><div class="ans"><p>The store takes 6 to 8 weeks. Ready-made software is set up in about 2 weeks. Ads start within a week of your go-ahead. Your proposal gives the dates for your project.</p></div></details>
+      <details><summary>How does payment work?<i aria-hidden="true"></i></summary><div class="ans"><p>50% to start and 50% at launch. Monthly fees start after launch. GST is extra.</p></div></details>
+      <details><summary>How do the ads work?<i aria-hidden="true"></i></summary><div class="ans"><p>We plan, run and improve your Meta and Google ads for a monthly fee. Your ad budget is separate and goes straight from you to Meta and Google. Monthly services have a 3-month minimum, because ads need time to learn.</p></div></details>
+      <details><summary>What do you need from us to start?<i aria-hidden="true"></i></summary><div class="ans"><p>Your logo and brand files, your product details and photos (we can help with the rest), and access to accounts such as your domain and seller panels.</p></div></details>
+      <details><summary>We already have a store. Can you fix or move it?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Send us the link and what's wrong. We tell you what it needs and what it costs before any work starts.</p></div></details>
     </div>
   </div>
 </section>
@@ -807,11 +874,11 @@ button,input{font:inherit;color:inherit}
           <div class="chipset" id="needs">
             <button class="chip" type="button" aria-pressed="true" data-v="an online store">Online store</button>
             <button class="chip" type="button" aria-pressed="false" data-v="product listings">Product listings</button>
-            <button class="chip" type="button" aria-pressed="false" data-v="inventory software">Inventory software</button>
-            <button class="chip" type="button" aria-pressed="false" data-v="a task manager for our team">Task manager</button>
-            <button class="chip" type="button" aria-pressed="false" data-v="custom software">Custom software</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="software to run the business">Software</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="a mobile app">Mobile app</button>
             <button class="chip" type="button" aria-pressed="false" data-v="an AI assistant">AI assistant</button>
-            <button class="chip" type="button" aria-pressed="false" data-v="fixing our current site">Fix my current site</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="ads">Ads</button>
+            <button class="chip" type="button" aria-pressed="false" data-v="something custom">Something custom</button>
           </div>
         </fieldset>
         <fieldset>
@@ -855,7 +922,7 @@ button,input{font:inherit;color:inherit}
     <div class="foot-row">
       <span>© 2026 Unmade · Websites, software and AI · Bengaluru</span>
       <nav aria-label="Footer">
-        <a href="#pricing">What we offer</a><a href="#build">How we build</a><a href="#team">Team</a><a href="#contact">Contact</a><a href="team/" rel="nofollow">Team sign-in</a>
+        <a href="#pricing">Build your plan</a><a href="#software">Software</a><a href="#growth">Ads</a><a href="#build">How we build</a><a href="#team">Team</a><a href="#contact">Contact</a><a href="team/" rel="nofollow">Team sign-in</a>
       </nav>
     </div>
   </div>
@@ -903,7 +970,7 @@ button,input{font:inherit;color:inherit}
       if (!e.isIntersecting) return;
       links.forEach((a) => a.setAttribute("aria-current", a.getAttribute("href") === "#" + e.target.id ? "true" : "false"));
     }), { rootMargin: "-45% 0px -50% 0px" });
-    ["services", "pricing", "build", "process", "team", "faq"].forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
+    ["base", "addons", "software", "growth", "team", "faq"].forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
     const rio = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("in"); rio.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
     $$(".rv").forEach((el) => { if (el.getBoundingClientRect().top < innerHeight) el.classList.add("in"); else rio.observe(el); });
   } else {
@@ -927,7 +994,7 @@ button,input{font:inherit;color:inherit}
     let sum = 0;
     ps.forEach((s) => (sum += s.getBoundingClientRect().width));
     if (!sum || !avail) { probe.remove(); return; }
-    const size = Math.min((100 * avail * 0.94) / sum, 420);
+    const size = Math.min((100 * avail * 0.94) / sum, 420, Math.max(96, innerHeight * 0.24)); // short laptop screens: keep the button on the first screen
     probe.style.fontSize = size + "px";
     const widths = ps.map((s) => s.getBoundingClientRect().width);
     probe.remove();
@@ -1060,76 +1127,153 @@ button,input{font:inherit;color:inherit}
     show(0); loop();
   }
 
-  /* ---------- plan builder: base + add-ons + software, live totals ----------
-     Edit prices here. once = one-time price (per unit when unit is set), month = monthly upkeep (per unit). */
-  const BASE = { id: "base", name: "Complete online store", once: 500000, month: 15000 };
-  const ADDONS = [
-    { id: "listing", name: "Product listing", what: "Title, description, specs and photos uploaded, on your store or any marketplace. Your first 100 are in the base.", once: 25, unit: "SKU", qty: 200, step: 50 },
-    { id: "photos", name: "AI product photos", what: "A clean white shot plus 4 lifestyle or model shots for each product.", once: 499, unit: "SKU", qty: 50, step: 10 },
-    { id: "market", name: "Marketplace store setup", what: "Amazon, Flipkart, Myntra or Meesho set up, with stock and prices kept in sync.", once: 25000, month: 4999, unit: "marketplace", qty: 2, step: 1 },
-    { id: "whatsapp", name: "WhatsApp order automation", what: "Order and COD confirmation, cart recovery and delivery updates on WhatsApp.", once: 19999, month: 4999 },
-    { id: "ai", name: "AI shopping assistant", what: "Answers customers on your store and WhatsApp, day and night, from your own catalogue.", once: 49999, month: 7500 },
-    { id: "app", name: "Mobile app", what: "Your store as an Android and iPhone app, with push notifications.", once: 250000, month: 10000 },
-    { id: "lang", name: "Extra language", what: "Your store in Hindi or any other language.", once: 40000, month: 2000, unit: "language", qty: 1, step: 1 },
-    { id: "loyalty", name: "Subscriptions and loyalty points", what: "Repeat orders on a schedule, and points that bring buyers back.", once: 60000, month: 3000 },
-    { id: "content", name: "Launch content", what: "30 reels and posts for your first month, made with AI and edited by us.", once: 60000 },
-    { id: "custom", name: "Custom feature", what: "Anything special to how you sell. Price confirmed after a call; this is the starting price.", once: 40000, month: 3000, unit: "feature", qty: 1, step: 1, from: true },
+  /* ---------- plan builder: the store, add-ons, software and ads, with a live price planBar ----------
+     EDIT PRICES HERE. once = one-time price in rupees (per unit when `unit` is set); month = monthly fee (per unit);
+     pack = how many units one step adds (and the minimum); from = "from" price, confirmed after a call. */
+  const LAKH = 100000;
+  const BASE = { id: "base", name: "Complete online store", once: 5 * LAKH, month: 25000 };
+  const GROUPS = {
+    addons: [
+      { id: "listing", icon: "list", name: "Product listing", what: "We write and upload every product: title, description, specs and photos. On your store or any marketplace.", once: 25, unit: "product", pack: 1000 },
+      { id: "photos", icon: "camera", name: "AI product photoshoot", what: "A clean studio shot plus 4 lifestyle or model shots for every product. No studio needed.", once: 1500, unit: "product", pack: 50 },
+      { id: "market", icon: "shop", name: "Marketplace launch", what: "Amazon, Flipkart, Myntra or Meesho set up and managed. Stock and prices stay in sync with your store.", once: 75000, month: 15000, unit: "marketplace", pack: 1 },
+      { id: "whatsapp", icon: "chat", name: "WhatsApp automation", what: "Order and COD confirmation, cart recovery and delivery updates, sent on WhatsApp by themselves.", once: 1 * LAKH, month: 15000 },
+      { id: "ai", icon: "spark", name: "AI shopping assistant", what: "Answers your customers day and night, on your store and on WhatsApp, from your own catalogue.", once: 1.5 * LAKH, month: 20000 },
+      { id: "app", icon: "phone", name: "Mobile app", what: "Your store as an Android and iPhone app, with push notifications.", once: 4 * LAKH, month: 25000 },
+      { id: "loyalty", icon: "repeat", name: "Subscriptions and loyalty", what: "Repeat orders on a schedule, and points that bring buyers back.", once: 1.5 * LAKH, month: 10000 },
+      { id: "custom", icon: "plus", name: "Custom feature", what: "Something special to how you sell? Tell us and we build it into your store.", once: 1 * LAKH, month: 10000, from: true },
+    ],
+    software: [
+      { id: "inventory", icon: "boxes", name: "Inventory manager", what: "Stock across your store, warehouses and marketplaces in one place. Low-stock alerts and purchase orders.", once: 2 * LAKH, month: 20000 },
+      { id: "lister", icon: "layers", name: "Listing manager", what: "Create a product once and publish it to your store and every marketplace. Prices and stock stay in step.", once: 1.5 * LAKH, month: 15000 },
+      { id: "tasks", icon: "check", name: "Task and team manager", what: "Boards, deadlines and reminders for your whole team, in one simple app.", once: 1.5 * LAKH, month: 15000 },
+      { id: "dash", icon: "chart", name: "Sales dashboard", what: "Today's orders, sales, returns and what to ship, on one screen. A daily report on WhatsApp.", once: 1.5 * LAKH, month: 15000 },
+      { id: "crm", icon: "users", name: "Customer CRM", what: "Every lead and repeat buyer in one place, with follow-up reminders so nobody is forgotten.", once: 1.5 * LAKH, month: 15000 },
+      { id: "customsw", icon: "code", name: "Custom software", what: "Need a tool that doesn't exist yet? We design and build it around your business.", once: 5 * LAKH, month: 25000, from: true },
+    ],
+    growth: [
+      { id: "ads", icon: "megaphone", name: "Ads management", what: "We plan, run and improve your Meta and Google ads every week. Your ad budget goes straight to Meta and Google.", month: 75000 },
+      { id: "creative", icon: "film", name: "Ad creatives and reels", what: "20 new ad videos and images every month, made to sell your products.", month: 75000 },
+      { id: "launch", icon: "rocket", name: "Launch campaign", what: "A full launch month: the plan, 30 reels and posts, and your first ads live.", once: 1.5 * LAKH },
+    ],
+  };
+  const PRESETS = [
+    { name: "Just the store", items: { base: 1 } },
+    { name: "New brand launch", items: { base: 1, photos: 50, whatsapp: 1, launch: 1 } },
+    { name: "Sell everywhere", items: { base: 1, listing: 1000, market: 2, inventory: 1 } },
+    { name: "Store + ads", items: { base: 1, ads: 1, creative: 1 } },
   ];
-  const SOFTWARE = [
-    { id: "inventory", name: "Inventory manager", what: "Stock across your store, warehouses and marketplaces in one place. Low-stock alerts and purchase orders.", once: 40000, month: 4999 },
-    { id: "lister", name: "Listing manager", what: "Make a product once and publish it to your store and every marketplace. Prices and stock stay in step.", once: 35000, month: 3999 },
-    { id: "tasks", name: "Task and team manager", what: "Boards, lists, deadlines and reminders for your whole team, in one simple app.", once: 25000, month: 2999 },
-    { id: "dash", name: "Orders and sales dashboard", what: "Today's orders, sales, returns and what to ship, on one screen. Daily report on WhatsApp.", once: 30000, month: 2999 },
-    { id: "crm", name: "Customer CRM", what: "Leads, follow-ups and repeat buyers, with reminders so nobody is forgotten.", once: 25000, month: 2999 },
-    { id: "billing", name: "Billing and GST invoices", what: "Invoices, credit notes and GST reports made for you.", once: 20000, month: 1999 },
-    { id: "payout", name: "Marketplace payout check", what: "We find unpaid orders, wrong fees and lost returns, and file the claims every month. First audit free.", once: 0, month: 4999 },
-  ];
-  const INR = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
-  const picks = new Map([["base", 1]]);
-  const all = [BASE, ...ADDONS, ...SOFTWARE];
-  function optRow(o) {
-    const li = document.createElement("li"); li.className = "opt";
-    const price = o.unit ? `${o.from ? "from " : ""}${INR(o.once)} per ${o.unit}` : o.once ? `${o.from ? "from " : ""}${INR(o.once)}` : "Free setup";
-    const month = o.month ? `+ ${INR(o.month)}/month${o.unit ? ` per ${o.unit}` : ""}` : "No monthly fee";
-    li.innerHTML = `<label class="opt-top"><input type="checkbox" data-item="${o.id}"><span class="opt-txt"><b>${o.name}</b><small>${o.what}</small></span><span class="pr"><b>${price}</b><small>${month}</small></span></label>` +
-      (o.unit ? `<div class="qty" hidden><label>How many ${o.unit}s?<input type="number" inputmode="numeric" min="1" step="${o.step}" value="${o.qty}" data-qty="${o.id}"></label></div>` : "");
-    return li;
-  }
-  const addBox = $("#addons"), swBox = $("#software");
-  if (addBox && swBox) {
-    ADDONS.forEach((o) => addBox.append(optRow(o)));
-    SOFTWARE.forEach((o) => swBox.append(optRow(o)));
-    const qtyOf = (id) => { const i = $(`[data-qty="${id}"]`); return i ? Math.max(1, parseInt(i.value, 10) || 1) : 1; };
-    const lineFor = (o) => {
-      const q = o.unit ? qtyOf(o.id) : 1;
-      return { o, q, once: o.once * q, month: (o.month || 0) * q, label: o.unit ? `${o.name} (${q.toLocaleString("en-IN")} ${o.unit}${q > 1 ? "s" : ""})` : o.name };
-    };
-    const lines = () => all.filter((o) => picks.has(o.id)).map(lineFor);
+  const ICON = {
+    list: '<path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/>',
+    camera: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/>',
+    shop: '<path d="M4 10v10h16V10M3 10l2-6h14l2 6a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0Z"/>',
+    chat: '<path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 21l2.1-5.6A8.5 8.5 0 1 1 21 11.5Z"/>',
+    spark: '<path d="M11 3l1.9 5.1L18 10l-5.1 1.9L11 17l-1.9-5.1L4 10l5.1-1.9zM18.5 15l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/>',
+    phone: '<rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/>',
+    repeat: '<path d="M17 2l4 4-4 4M3 11V9a3 3 0 0 1 3-3h15M7 22l-4-4 4-4M21 13v2a3 3 0 0 1-3 3H3"/>',
+    plus: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8M8 12h8"/>',
+    boxes: '<path d="M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8"/>',
+    layers: '<path d="M12 3l9 5-9 5-9-5zM3 12.5l9 5 9-5M3 16.5l9 5 9-5"/>',
+    check: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 12l3 3 5-6"/>',
+    chart: '<path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6"/>',
+    users: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.6a3.5 3.5 0 0 1 0 6.8M21.5 20a6.5 6.5 0 0 0-4-6"/>',
+    code: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/>',
+    megaphone: '<path d="M3 10v4h3l8 5V5l-8 5zM18 9a4 4 0 0 1 0 6"/>',
+    film: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/>',
+    rocket: '<path d="M12 3c4 2.5 6 6 6 10l-3 3H9l-3-3c0-4 2-7.5 6-10zM9.5 16l-1.5 5 4-2 4 2-1.5-5"/><circle cx="12" cy="10" r="1.7"/>',
+  };
+  const rupee = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+  const short = (n) => n >= LAKH ? `₹${+(n / LAKH).toFixed(2)} lakh` : rupee(n);
+  const num = (n) => n.toLocaleString("en-IN");
+  const planEl = $("#pricing"), planBar = $("#planbar");
+  if (planEl && planBar) {
+    const items = [BASE, ...GROUPS.addons, ...GROUPS.software, ...GROUPS.growth];
+    const byId = Object.fromEntries(items.map((o) => [o.id, o]));
+    const picks = new Map([["base", 1]]);
+    const units = (o, q) => `${num(q)} ${o.unit}${q === 1 ? "" : "s"}`;
+
+    function tile(o) {
+      const li = document.createElement("li"); li.className = "tile"; li.dataset.tile = o.id;
+      const main = o.once ? `${o.from ? "<small>from</small> " : ""}${short(o.once)}${o.unit ? ` <small>per ${o.unit}</small>` : ""}` : `${short(o.month)} <small>a month</small>`;
+      const sub = !o.once ? "No setup fee"
+        : o.month ? `+ ${o.from ? "from " : ""}${rupee(o.month)} a month${o.unit ? " each" : ""}`
+        : o.pack > 1 ? `In packs of ${num(o.pack)} · ${short(o.once * o.pack)} a pack` : "One time, no monthly fee";
+      li.innerHTML = `<button class="tile-main" type="button" data-toggle="${o.id}" aria-pressed="false">
+        <span class="t-top"><span class="t-ic" aria-hidden="true"><svg viewBox="0 0 24 24">${ICON[o.icon]}</svg></span><span class="t-add" aria-hidden="true"></span></span>
+        <b class="t-name">${o.name}</b><span class="t-what">${o.what}</span>
+        <span class="t-price"><b>${main}</b><span>${sub}</span></span></button>` +
+        (o.unit ? `<div class="t-qty" hidden><button type="button" data-step="-1" data-for="${o.id}" aria-label="Fewer ${o.unit}s">−</button><output aria-live="polite"><b></b><span></span></output><button type="button" data-step="1" data-for="${o.id}" aria-label="More ${o.unit}s">+</button></div>` : "");
+      return li;
+    }
+    Object.entries(GROUPS).forEach(([g, list]) => { const ul = $(`.tiles[data-group="${g}"]`); if (ul) list.forEach((o) => ul.append(tile(o))); });
+    const presetBox = $("#presets");
+    PRESETS.forEach((p, i) => { const b = document.createElement("button"); b.type = "button"; b.className = "preset"; b.dataset.preset = i; b.textContent = p.name; b.setAttribute("aria-pressed", "false"); presetBox.append(b); });
+
+    const lines = () => items.filter((o) => picks.has(o.id)).map((o) => {
+      const q = picks.get(o.id);
+      return { o, q, once: (o.once || 0) * q, month: (o.month || 0) * q, label: o.unit ? `${o.name} (${units(o, q)})` : o.name };
+    });
+    const totals = (ls) => ({ once: ls.reduce((s, l) => s + l.once, 0), month: ls.reduce((s, l) => s + l.month, 0), from: ls.some((l) => l.o.from) });
     function planText() {
       const ls = lines(); if (!ls.length) return "";
-      const once = ls.reduce((s, l) => s + l.once, 0), month = ls.reduce((s, l) => s + l.month, 0);
-      return `my plan: ${ls.map((l) => l.label).join(", ")} (about ${INR(once)} one time and ${INR(month)} a month)`;
+      const t = totals(ls), parts = [];
+      if (t.once) parts.push(`${rupee(t.once)} one time`);
+      if (t.month) parts.push(`${rupee(t.month)} a month`);
+      return `my plan: ${ls.map((l) => l.label).join(", ")} (about ${parts.join(" and ")})`;
     }
     function draw() {
-      const ls = lines();
-      $("#sumList").innerHTML = ls.length ? ls.map((l) => `<li><span>${l.label}</span><b>${l.once ? INR(l.once) : "Free"}</b></li>`).join("") : `<li class="none">Tick anything on the left to start.</li>`;
-      $("#sumOnce").textContent = INR(ls.reduce((s, l) => s + l.once, 0)) + (ls.some((l) => l.o.from) ? "+" : "");
-      $("#sumMonth").textContent = INR(ls.reduce((s, l) => s + l.month, 0));
+      $$("[data-tile]", planEl).forEach((el) => {
+        const id = el.dataset.tile, on = picks.has(id), o = byId[id];
+        el.classList.toggle("on", on);
+        const btn = $("[data-toggle]", el); if (btn) btn.setAttribute("aria-pressed", String(on));
+        const qty = $(".t-qty", el);
+        if (qty) { qty.hidden = !on; if (on) { const q = picks.get(id); $("output b", qty).textContent = units(o, q); $("output span", qty).textContent = rupee(o.once * q) + (o.month ? " + " + rupee(o.month * q) + " a month" : ""); } }
+      });
+      const ls = lines(), t = totals(ls);
+      $("#sumList").innerHTML = ls.length ? ls.map((l) => `<li><span>${l.label}</span><span class="amt"><b>${l.once ? (l.o.from ? "from " : "") + rupee(l.once) : rupee(l.month) + " a month"}</b>${l.once && l.month ? `+ ${rupee(l.month)} a month` : ""}</span><button type="button" data-remove="${l.o.id}" aria-label="Remove ${l.o.name}">×</button></li>`).join("") : `<li class="none">Nothing yet. Tap anything above to add it.</li>`;
+      $("#sumOnce").textContent = rupee(t.once) + (t.from ? "+" : "");
+      $("#sumMonth").textContent = rupee(t.month) + (t.from ? "+" : "");
+      $("#pbCount").textContent = `${ls.length} item${ls.length === 1 ? "" : "s"}`;
+      $$(".preset", presetBox).forEach((b) => {
+        const want = PRESETS[b.dataset.preset].items, keys = Object.keys(want);
+        b.setAttribute("aria-pressed", String(keys.length === picks.size && keys.every((k) => picks.get(k) === want[k])));
+      });
     }
-    $("#pricing").addEventListener("change", (e) => {
-      const c = e.target.closest("[data-item]");
-      if (c) {
-        if (c.checked) picks.set(c.dataset.item, 1); else picks.delete(c.dataset.item);
-        const q = c.closest(".opt")?.querySelector(".qty"); if (q) q.hidden = !c.checked;
-        c.closest(".opt, .base")?.classList.toggle("on", c.checked);
-      }
+    function onClick(e) {
+      const tg = e.target.closest("[data-toggle]"), st = e.target.closest("[data-step]"), pr = e.target.closest("[data-preset]"), rm = e.target.closest("[data-remove]");
+      if (tg) { const o = byId[tg.dataset.toggle]; if (picks.has(o.id)) picks.delete(o.id); else picks.set(o.id, o.pack || 1); }
+      else if (st) { const o = byId[st.dataset.for], q = (picks.get(o.id) || o.pack) + Number(st.dataset.step) * o.pack; if (q < o.pack) picks.delete(o.id); else picks.set(o.id, q); }
+      else if (pr) { picks.clear(); Object.entries(PRESETS[pr.dataset.preset].items).forEach(([k, v]) => picks.set(k, v)); }
+      else if (rm) picks.delete(rm.dataset.remove);
+      else return;
       draw();
+    }
+    planEl.addEventListener("click", onClick);
+    planBar.addEventListener("click", onClick);
+
+    const panel = $("#pbPanel"), toggle = $("#pbToggle");
+    const openPanel = (open) => { panel.hidden = !open; toggle.setAttribute("aria-expanded", String(open)); };
+    toggle.addEventListener("click", () => openPanel(panel.hidden));
+    addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { openPanel(false); toggle.focus(); } });
+    $("#sumSend").addEventListener("click", () => {
+      const t = planText();
+      if (!t) { openPanel(true); return; }
+      extra = t; refresh(); openPanel(false);
+      document.getElementById("contact").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+      say("Your plan is in the message. Send it to us.");
     });
-    $("#pricing").addEventListener("input", (e) => { if (e.target.matches("[data-qty]")) draw(); });
-    $(".base")?.classList.add("on");
-    draw();
-    $("#sumSend").addEventListener("click", () => { extra = planText(); refresh(); document.getElementById("contact").scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); say(extra ? "Your plan is in the message below." : "Tick something first."); });
-    $("#sumCopy").addEventListener("click", () => { const t = planText(); if (t) copyText("Hi Unmade! Here is " + t + ".", "Plan copied."); else say("Tick something first."); });
+
+    // The planBar follows you through the plan section only.
+    const root = document.documentElement;
+    function placeBar() {
+      const r = planEl.getBoundingClientRect();
+      const show = r.top < innerHeight * 0.55 && r.bottom > innerHeight * 0.6;
+      if (show !== planBar.classList.contains("show")) { planBar.classList.toggle("show", show); root.classList.toggle("bar-on", show); if (!show) openPanel(false); }
+      if (show) root.style.setProperty("--pb-h", planBar.offsetHeight + "px");
+    }
+    addEventListener("scroll", placeBar, { passive: true });
+    addEventListener("resize", placeBar);
+    draw(); placeBar();
   }
 
   /* ---------- magnetic buttons ---------- */
