@@ -18,6 +18,9 @@ Everything is in one file, `index.html`: the words, prices, colours and animatio
 | A price, or what we sell | `EDIT PRICES HERE`. One list holds the store, every add-on, software and ads service. `once` is the one-time price, `month` is the monthly fee. |
 | What the store includes | `bc-list` |
 | The ready plans (the round buttons) | `const PRESETS` |
+| “What is a listing?” and the marketplace names | `class="explain"` (the names are in `ex-mkts`) |
+| The words on the price bar and its button | `pb-note` and `Get my exact quote` |
+| The animations | `motion kit`. They switch off by themselves for visitors who ask their device for less motion. |
 | Team | `TEAM` |
 | Questions and answers | `FAQ` |
 

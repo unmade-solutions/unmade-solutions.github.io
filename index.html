@@ -516,6 +516,96 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
 .foot-row a{text-decoration:none}
 .foot-row a:hover{color:var(--ink);text-decoration:underline}
 
+/* what is a listing: plain-words explainer above the add-on tiles */
+.explain{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);background:var(--paper);border:1.5px solid var(--ink);margin-bottom:clamp(18px,2.4vw,28px)}
+.ex-l{display:grid;gap:14px;align-content:start;padding:clamp(20px,2.6vw,36px)}
+.ex-tag{font:500 12px/1 var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--forest)}
+.explain h4{margin:0;font:800 clamp(30px,3.4vw,48px)/.92 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
+.explain p{margin:0;color:var(--ink-2);max-width:56ch}
+.ex-parts{list-style:none;margin:4px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;counter-reset:ex}
+.ex-parts li{counter-increment:ex;display:grid;grid-template-columns:26px minmax(0,1fr);gap:2px 10px;padding:11px 12px;border:1px solid var(--rule);transition:border-color .3s,background .3s,transform .45s var(--ease)}
+.ex-parts li::before{content:counter(ex);grid-row:1/3;display:grid;place-items:center;width:26px;height:26px;background:var(--paper-2);font:600 12px/1 var(--f-mono);transition:background .3s,color .3s}
+.ex-parts b{font:700 15.5px/1.25 var(--f-body)}
+.ex-parts span{grid-column:2;font-size:13.5px;line-height:1.35;color:var(--ink-2)}
+.ex-parts li.hot{border-color:var(--forest);background:color-mix(in srgb,var(--forest) 8%,var(--paper));transform:translateX(4px)}
+.ex-parts li.hot::before{background:var(--forest);color:var(--forest-ink)}
+.ex-r{display:grid;place-items:center;padding:clamp(22px,2.6vw,36px);background:color-mix(in srgb,var(--forest) 12%,var(--paper-2));border-left:1.5px solid var(--ink);overflow:hidden}
+.lcard{width:min(280px,100%);background:var(--paper);color:var(--ink);border:1.5px solid var(--ink);box-shadow:10px 10px 0 var(--forest);transform:rotate(-2deg);transition:transform .7s var(--ease)}
+.explain:hover .lcard{transform:rotate(0)}
+.lc-cap{display:flex;justify-content:space-between;gap:10px;padding:9px 10px;border-bottom:1px solid var(--rule);font:500 10.5px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2)}
+.lc-photo{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:5px;margin:8px;height:138px}
+.lc-photo i{background:linear-gradient(150deg,#7c8b5e,#4c5a3a)}
+.lc-photo i:first-child{grid-row:1/3}
+.lc-photo i:nth-child(2){background:linear-gradient(150deg,#a3ad86,#6f7c54)}
+.lc-photo i:nth-child(3){background:linear-gradient(150deg,#5d6b45,#39452b)}
+.lc-body{display:grid;gap:10px;justify-items:start;padding:4px 10px 12px}
+.lc-title{font:700 15px/1.25 var(--f-body)}
+.lc-price{display:flex;align-items:baseline;gap:8px;font:600 17px/1 var(--f-mono)}
+.lc-price s{font-weight:400;font-size:12px;color:var(--ink-2)}
+.lc-price em{font:600 11px/1 var(--f-mono);font-style:normal;color:var(--forest)}
+.lc-size{display:flex;gap:5px}
+.lc-size i{font:600 11px/1 var(--f-mono);font-style:normal;padding:6px 8px;border:1px solid var(--rule)}
+.lc-size i:nth-child(2){background:var(--ink);border-color:var(--ink);color:var(--paper)}
+.lc-desc{display:grid;gap:5px;width:100%}
+.lc-desc i{height:6px;background:var(--rule)}
+.lc-desc i:last-child{width:62%}
+.lc-spec{display:flex;flex-wrap:wrap;gap:5px}
+.lc-spec i{font:500 10.5px/1 var(--f-mono);font-style:normal;padding:5px 7px;background:var(--paper-2);color:var(--ink-2)}
+.lcard [data-part]{outline:2px solid transparent;outline-offset:3px;transition:outline-color .3s}
+.lcard [data-part].hot{outline-color:var(--forest)}
+.lc-live{display:flex;align-items:center;gap:8px;padding:10px;border-top:1px solid var(--rule);font:500 12px/1 var(--f-mono);color:var(--ink-2)}
+.lc-live i{width:8px;height:8px;border-radius:50%;background:var(--leaf);animation:pulse 2s infinite}
+.lc-live b{color:var(--ink);font-weight:600}
+.ex-where{grid-column:1/-1;display:grid;gap:12px;padding:clamp(16px,2vw,24px) clamp(20px,2.6vw,36px);border-top:1.5px solid var(--ink)}
+.ex-mkts{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.ex-mkts li{padding:10px 14px;border:1.5px solid var(--rule);font:700 15px/1 var(--f-body);transition:background .35s,color .35s,border-color .35s,transform .45s var(--ease)}
+.ex-mkts li.on{background:var(--forest);border-color:var(--forest);color:var(--forest-ink);transform:translateY(-3px)}
+.explain .ex-note{font:400 13px/1.5 var(--f-mono);max-width:none}
+.ex-ways{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1.5px solid var(--ink)}
+.ex-ways li{display:grid;gap:7px;align-content:start;padding:clamp(14px,1.8vw,22px) clamp(20px,2.6vw,36px)}
+.ex-ways li+li{border-left:1px solid var(--rule)}
+.ex-ways small{font:500 11px/1 var(--f-mono);letter-spacing:.12em;text-transform:uppercase;color:var(--forest)}
+.ex-ways b{font:700 17px/1.25 var(--f-body)}
+.ex-ways span{font-size:14.5px;line-height:1.45;color:var(--ink-2)}
+.ex-ways a{color:var(--forest);font-weight:600}
+@media (max-width:860px){.explain{grid-template-columns:minmax(0,1fr)}.ex-r{border-left:0;border-top:1.5px solid var(--ink)}.ex-ways{grid-template-columns:minmax(0,1fr)}.ex-ways li+li{border-left:0;border-top:1px solid var(--rule)}}
+@media (max-width:520px){.ex-parts span{display:none}.ex-parts li{align-items:center;padding:9px 10px}.ex-parts li::before{grid-row:auto}.ex-parts b{font-size:14.5px}}
+
+/* extra motion. Hidden-at-rest states only apply under .mo, which JS adds when motion is allowed */
+.h2 .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em .03em 0;margin:-.1em -.03em 0}
+.h2 .w>span{display:inline-block;transition:transform 1s var(--ease);transition-delay:calc(var(--i,0) * 60ms)}
+.mo .h2.split:not(.in) .w>span{transform:translateY(110%) rotate(5deg)}
+.step{position:relative;border-top:0}
+.step::before{content:"";position:absolute;inset:0 0 auto 0;height:1.5px;background:var(--ink);transform-origin:left;transition:transform 1.3s var(--ease)}
+.mo .step:not(.seen)::before{transform:scaleX(0)}
+.step-n{transition:transform .9s var(--ease) .15s}
+.mo .step:not(.seen) .step-n{transform:scale(0) rotate(-90deg)}
+.bc-list li{transition:opacity .5s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--i,0) * 70ms)}
+.mo .bc-list:not(.go) li{opacity:0;transform:translateX(-14px)}
+.basecard{position:relative}
+.basecard::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .45s;background:radial-gradient(460px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--mint) 15%,transparent),transparent 70%)}
+.basecard.lit::after{opacity:1}
+.tile{position:relative}
+.tile::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(250px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--forest) 15%,transparent),transparent 72%)}
+.tile.lit{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateY(-4px);transition:border-color .25s,background .25s,transform .14s linear,box-shadow .45s var(--ease)}
+.tile.lit::before{opacity:1}
+.mo .tiles:not(.tin) .tile{opacity:0}
+.mo .tiles.tin .tile{animation:tile-in .85s var(--ease) backwards;animation-delay:calc(var(--i,0) * 65ms)}
+@keyframes tile-in{from{opacity:0;transform:translateY(36px) scale(.95)}}
+.pb-tot b{transform-origin:right center}
+.fx-bit,.fx-chip{position:fixed;left:0;top:0;z-index:70;pointer-events:none}
+.fx-bit{width:9px;height:9px;background:var(--forest)}
+.fx-chip{padding:8px 12px;background:var(--mint);color:var(--deep);font:700 14px/1 var(--f-mono);border-radius:999px;white-space:nowrap;box-shadow:0 10px 24px -10px rgba(0,0,0,.5)}
+.cur{position:fixed;left:0;top:0;z-index:80;width:14px;height:14px;margin:-7px 0 0 -7px;border:1.5px solid #fff;mix-blend-mode:difference;pointer-events:none;opacity:0;transition:opacity .3s,width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease),background .3s}
+.cur.on{opacity:1}
+.cur.big{width:44px;height:44px;margin:-22px 0 0 -22px;background:rgba(255,255,255,.16)}
+.wipe{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:var(--forest);color:var(--forest-ink);transform:translateY(101%);pointer-events:none;visibility:hidden}
+.wipe.run{visibility:visible}
+.wipe-in{display:grid;gap:16px;justify-items:center;text-align:center;padding:24px}
+.wipe small{font:500 12px/1 var(--f-mono);letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.wipe b{font:800 clamp(52px,10vw,150px)/.88 var(--f-display);font-variation-settings:"wdth" 74;text-transform:uppercase}
+.wipe span{font:500 clamp(13px,1.5vw,17px)/1.4 var(--f-mono);opacity:.9}
+
 /* motion helpers: content is visible at rest; JS only adds a slide */
 .js .rv{transform:translateY(26px);transition:transform 1s var(--ease)}
 .js .rv.in{transform:none}
@@ -620,8 +710,8 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
 <!-- MARQUEE -->
 <div class="marquee" aria-hidden="true">
   <div class="marquee-track">
-    <span>Online stores</span><span>Product listings</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
-    <span>Online stores</span><span>Product listings</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
+    <span>Online stores</span><span>Product listings</span><span>Marketplace launches</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
+    <span>Online stores</span><span>Product listings</span><span>Marketplace launches</span><span>Inventory software</span><span>Mobile apps</span><span>AI assistants</span><span>WhatsApp automation</span><span>Ads that sell</span>
   </div>
 </div>
 
@@ -632,7 +722,7 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
       <span class="label">Build your plan</span>
       <div class="row">
         <h2 class="h2" id="price-title">Start with the store. <em>Add what you need.</em></h2>
-        <p class="lead">Tap anything to add it. Your price sits at the bottom of the screen and updates as you go. No hidden costs.</p>
+        <p class="lead">Tap anything to add it. Your estimate sits at the bottom of the screen and updates as you go. You get the exact quote after a free 20-minute call. No hidden costs.</p>
       </div>
     </div>
 
@@ -677,6 +767,45 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
     <!-- 2. Add-ons -->
     <div class="step" id="addons">
       <header class="step-h"><span class="step-n">2</span><h3>Add-ons</h3><p>Extras for your store. Take one, take all, or skip them.</p></header>
+      <aside class="explain rv" aria-labelledby="ex-title">
+        <div class="ex-l">
+          <span class="ex-tag">In simple words</span>
+          <h4 id="ex-title">What is a listing?</h4>
+          <p>A listing is one product put up for sale online. It is the page a shopper sees before they buy. Every listing has six parts, and we make all six for you.</p>
+          <ol class="ex-parts">
+            <li data-part="photo"><b>Photos</b><span>Clear shots from every side</span></li>
+            <li data-part="title"><b>Title</b><span>The name shoppers search for</span></li>
+            <li data-part="price"><b>Price</b><span>MRP, selling price and offers</span></li>
+            <li data-part="size"><b>Sizes and colours</b><span>Every option, with its own stock</span></li>
+            <li data-part="desc"><b>Description</b><span>What it is and why to buy it</span></li>
+            <li data-part="spec"><b>Category details</b><span>Fabric, fit, weight: what each marketplace asks for</span></li>
+          </ol>
+        </div>
+        <div class="ex-r" aria-hidden="true">
+          <div class="lcard">
+            <div class="lc-cap"><span>Example listing</span><span>1 product</span></div>
+            <div class="lc-photo" data-part="photo"><i></i><i></i><i></i></div>
+            <div class="lc-body">
+              <b class="lc-title" data-part="title">Men's linen shirt, olive green</b>
+              <span class="lc-price" data-part="price"><b>₹1,499</b><s>₹2,499</s><em>40% off</em></span>
+              <span class="lc-size" data-part="size"><i>S</i><i>M</i><i>L</i><i>XL</i></span>
+              <span class="lc-desc" data-part="desc"><i></i><i></i><i></i></span>
+              <span class="lc-spec" data-part="spec"><i>Fabric · Linen</i><i>Fit · Regular</i></span>
+            </div>
+            <div class="lc-live"><i></i><span>Live on <b id="exLive">your own store</b></span></div>
+          </div>
+        </div>
+        <div class="ex-where">
+          <span class="ex-tag">Where we list your products</span>
+          <ul class="ex-mkts"><li data-as="your own store">Your own store</li><li>Amazon</li><li>Flipkart</li><li>Myntra</li><li>Ajio</li><li>JioMart</li><li>Meesho</li><li>Nykaa</li><li>Tata CLiQ</li></ul>
+          <p class="ex-note">Each marketplace wants listings in its own format. Some, like Myntra, Ajio and Nykaa, approve a brand before it can sell. We help you apply.</p>
+        </div>
+        <ul class="ex-ways">
+          <li><small>Add-on</small><b>We write your listings</b><span>We write and upload every product for you. ₹25 a product.</span></li>
+          <li><small>Add-on</small><b>We launch you on a marketplace</b><span>We open your seller account, put your products up and manage it every month.</span></li>
+          <li><small>Software</small><b>Or run it yourself</b><span>Listing manager: add a product once and it goes to your store and every marketplace. <a href="#software">See it in Software</a></span></li>
+        </ul>
+      </aside>
       <ul class="tiles" data-group="addons"></ul>
     </div>
 
@@ -710,13 +839,13 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
   <div class="pb-panel" id="pbPanel" hidden>
     <div class="wrap">
       <ul class="pb-list" id="sumList"></ul>
-      <p class="pb-note">50% to start, the rest at launch. Monthly fees start after launch. Prices exclude GST.</p>
+      <p class="pb-note">This total is an estimate. You get a fixed quote after a free 20-minute call. 50% to start, the rest at launch. Monthly fees start after launch. Prices exclude GST.</p>
     </div>
   </div>
   <div class="wrap pb-in">
     <button class="pb-toggle" type="button" id="pbToggle" aria-expanded="false" aria-controls="pbPanel"><b>Your plan</b><span id="pbCount">1 item</span><i aria-hidden="true"></i></button>
-    <div class="pb-tot"><span><small>One time</small><b id="sumOnce">₹5,00,000</b></span><span><small>Every month</small><b id="sumMonth">₹25,000</b></span></div>
-    <button class="pb-send" type="button" id="sumSend">Send us this plan <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="pb-tot"><span><small>Est. one time</small><b id="sumOnce">₹5,00,000</b></span><span><small>Est. monthly</small><b id="sumMonth">₹25,000</b></span></div>
+    <button class="pb-send" type="button" id="sumSend">Get my exact quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
   </div>
 </div>
 
@@ -848,6 +977,8 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
       <details open><summary>Why does the store cost ₹5 lakh?<i aria-hidden="true"></i></summary><div class="ans"><p>Because it is built for your brand, not made from a template. The price covers the design, every page, payments, shipping, your first 100 products, hosting set-up, training and the launch. The three founders do the work themselves.</p></div></details>
       <details><summary>What do I pay every month?<i aria-hidden="true"></i></summary><div class="ans"><p>Care for the store is ₹25,000 a month. It covers updates, security, daily backups, uptime checks and up to 10 small changes. Each add-on and software shows its own monthly fee, and your plan adds them up for you.</p></div></details>
       <details><summary>Can I take only software, or only ads?<i aria-hidden="true"></i></summary><div class="ans"><p>Yes. Take the store out of your plan and pick what you need. Every software and service works without our store.</p></div></details>
+      <details><summary>Is the price on this page final?<i aria-hidden="true"></i></summary><div class="ans"><p>The store is a fixed ₹5 lakh. Add-ons and software are priced on this page, and anything marked “from” depends on what you need. The bar at the bottom gives you an estimate. After a free 20-minute call you get a fixed quote, before any work starts.</p></div></details>
+      <details><summary>What is a listing, and where do you list?<i aria-hidden="true"></i></summary><div class="ans"><p>A listing is one product put up for sale online: its photos, title, price, sizes, description and category details. We write and upload listings on your own store and on marketplaces like Amazon, Flipkart, Myntra, Ajio, JioMart, Meesho and Nykaa. If you want to do it yourself, our Listing manager software publishes a product everywhere from one place.</p></div></details>
       <details><summary>How long does it take?<i aria-hidden="true"></i></summary><div class="ans"><p>The store takes 6 to 8 weeks. Ready-made software is set up in about 2 weeks. Ads start within a week of your go-ahead. Your proposal gives the dates for your project.</p></div></details>
       <details><summary>How does payment work?<i aria-hidden="true"></i></summary><div class="ans"><p>50% to start and 50% at launch. Monthly fees start after launch. GST is extra.</p></div></details>
       <details><summary>How do the ads work?<i aria-hidden="true"></i></summary><div class="ans"><p>We plan, run and improve your Meta and Google ads for a monthly fee. Your ad budget is separate and goes straight from you to Meta and Google. Monthly services have a 3-month minimum, because ads need time to learn.</p></div></details>
@@ -945,6 +1076,110 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fine = matchMedia("(pointer: fine)").matches;
   const tok = (n) => getComputedStyle(root).getPropertyValue(n).trim();
+
+  /* ---------- motion kit: everything here is skipped when the visitor asks for reduced motion ---------- */
+  const mo = !reduce && "IntersectionObserver" in window && !!document.body.animate;
+  if (mo) root.classList.add("mo");
+  // Run fn once, the first time el scrolls into view (straight away when motion is off).
+  const seen = (el, fn, margin = "0px 0px -10% 0px") => {
+    if (!el) return;
+    if (!mo) { fn(el); return; }
+    const o = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); fn(el); } }, { rootMargin: margin });
+    o.observe(el);
+  };
+  const jump = (el) => { try { el.scrollIntoView({ behavior: "instant" }); } catch (e) { el.scrollIntoView(); } };
+  // A number that rolls to its new value.
+  const roll = (el, to, tail = "") => {
+    const from = el._cur == null ? to : el._cur;
+    cancelAnimationFrame(el._raf);
+    el.dataset.v = rupee(to) + tail;
+    if (!mo || from === to || document.hidden) { el._cur = to; el.textContent = rupee(to) + tail; return; }
+    const t0 = performance.now();
+    const step = (now) => {
+      const k = Math.min(1, (now - t0) / 560), v = from + (to - from) * (1 - Math.pow(1 - k, 4));
+      el._cur = k === 1 ? to : v;
+      el.textContent = rupee(el._cur) + (k === 1 ? tail : "");
+      if (k < 1) el._raf = requestAnimationFrame(step);
+    };
+    el._raf = requestAnimationFrame(step);
+  };
+  const bump = (el) => { if (mo && el) el.animate([{ transform: "scale(1)" }, { transform: "scale(1.18)", color: tok("--mint") }, { transform: "scale(1)" }], { duration: 460, easing: "cubic-bezier(.16,1,.3,1)" }); };
+  // A burst of small brand squares.
+  const burst = (x, y) => {
+    if (!mo) return;
+    const cols = [tok("--forest"), tok("--ink"), tok("--leaf") || tok("--forest")];
+    for (let i = 0; i < 12; i++) {
+      const bit = document.createElement("i"); bit.className = "fx-bit"; bit.style.background = cols[i % 3]; document.body.append(bit);
+      const a = (Math.PI * 2 * i) / 12 + Math.random() * 0.5, d = 44 + Math.random() * 66, s = 0.5 + Math.random() * 0.9;
+      const fx = bit.animate([
+        { transform: `translate(${x - 4}px,${y - 4}px) scale(${s}) rotate(0deg)`, opacity: 1 },
+        { transform: `translate(${x - 4 + Math.cos(a) * d}px,${y - 4 + Math.sin(a) * d + 24}px) scale(0) rotate(${i % 2 ? 240 : -240}deg)`, opacity: 0.9 }
+      ], { duration: 620 + Math.random() * 280, easing: "cubic-bezier(.16,1,.3,1)" });
+      fx.onfinish = () => bit.parentNode && bit.parentNode.removeChild(bit);
+    }
+  };
+  // A price chip that flies from one element to another.
+  const fly = (fromEl, toEl, text, done) => {
+    if (!mo || !fromEl || !toEl) { if (done) done(); return; }
+    const a = fromEl.getBoundingClientRect(), b = toEl.getBoundingClientRect();
+    const chip = document.createElement("span"); chip.className = "fx-chip"; chip.textContent = text; document.body.append(chip);
+    const w = chip.offsetWidth, h = chip.offsetHeight;
+    const x0 = a.left + a.width / 2 - w / 2, y0 = a.top + a.height / 2 - h / 2, x1 = b.left + b.width / 2 - w / 2, y1 = b.top + b.height / 2 - h / 2;
+    const fx = chip.animate([
+      { transform: `translate(${x0}px,${y0}px) scale(.6)`, opacity: 0 },
+      { transform: `translate(${x0}px,${y0 - 28}px) scale(1.1)`, opacity: 1, offset: 0.24 },
+      { transform: `translate(${x1}px,${y1}px) scale(.72)`, opacity: 0.3 }
+    ], { duration: 780, easing: "cubic-bezier(.5,0,.2,1)" });
+    fx.onfinish = () => { if (chip.parentNode) chip.parentNode.removeChild(chip); if (done) done(); };
+  };
+  // A full-screen wipe: covers the page, runs mid() behind it, then leaves.
+  const wipe = (big, small, mid) => {
+    if (!mo) { mid(false); return; }
+    let w = $(".wipe");
+    if (!w) { w = document.createElement("div"); w.className = "wipe"; w.setAttribute("aria-hidden", "true"); w.innerHTML = '<div class="wipe-in"><small>Your estimate</small><b></b><span></span></div>'; document.body.append(w); }
+    $("b", w).textContent = big; $("span", w).textContent = small;
+    w.classList.add("run");
+    const ease = "cubic-bezier(.7,0,.2,1)";
+    w.animate([{ transform: "translateY(101%)" }, { transform: "none" }], { duration: 520, easing: ease, fill: "forwards" }).onfinish = () => {
+      mid(true);
+      setTimeout(() => {
+        w.animate([{ transform: "none" }, { transform: "translateY(-101%)" }], { duration: 560, easing: ease, fill: "forwards" }).onfinish = () => { w.classList.remove("run"); w.getAnimations().forEach((a) => a.cancel()); };
+      }, 700);
+    };
+  };
+  // Pointer glow (and a slight 3D tilt when max > 0).
+  const follow = (el, max = 0) => {
+    if (!fine || !mo) return;
+    let raf = 0, ev = null;
+    const apply = () => {
+      raf = 0;
+      const r = el.getBoundingClientRect(), x = (ev.clientX - r.left) / r.width, y = (ev.clientY - r.top) / r.height;
+      el.style.setProperty("--mx", (x * 100).toFixed(1) + "%"); el.style.setProperty("--my", (y * 100).toFixed(1) + "%");
+      if (max) { el.style.setProperty("--ry", ((x - 0.5) * 2 * max).toFixed(2) + "deg"); el.style.setProperty("--rx", ((0.5 - y) * 2 * max).toFixed(2) + "deg"); }
+    };
+    el.addEventListener("pointermove", (e) => { if (e.pointerType === "touch") return; ev = e; el.classList.add("lit"); if (!raf) raf = requestAnimationFrame(apply); });
+    el.addEventListener("pointerleave", () => el.classList.remove("lit"));
+  };
+
+  // Section headings come up word by word.
+  if (mo) $$(".h2").forEach((h) => {
+    let i = 0;
+    h.setAttribute("aria-label", h.textContent.trim().replace(/\s+/g, " "));
+    const wrap = (node) => [...node.childNodes].forEach((n) => {
+      if (n.nodeType === 1) { wrap(n); return; }
+      if (n.nodeType !== 3) return;
+      const frag = document.createDocumentFragment();
+      n.textContent.split(/(\s+)/).forEach((part) => {
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.append(" "); return; }
+        const w = document.createElement("span"), s = document.createElement("span");
+        w.className = "w"; s.textContent = part; s.style.setProperty("--i", i++); w.append(s); frag.append(w);
+      });
+      n.replaceWith(frag);
+    });
+    wrap(h); h.classList.add("split");
+    seen(h, () => h.classList.add("in"));
+  });
 
   /* ---------- header, progress, process line ---------- */
   const nav = $(".nav"), bar = $(".progress i"), track = $("#track");
@@ -1134,9 +1369,9 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
   const BASE = { id: "base", name: "Complete online store", once: 5 * LAKH, month: 25000 };
   const GROUPS = {
     addons: [
-      { id: "listing", icon: "list", name: "Product listing", what: "We write and upload every product: title, description, specs and photos. On your store or any marketplace.", once: 25, unit: "product", pack: 1000 },
+      { id: "listing", icon: "list", name: "Product listing", what: "A listing is one product page: photos, title, price, sizes and description. We write and upload each one, on your store or any marketplace.", once: 25, unit: "product", pack: 1000 },
       { id: "photos", icon: "camera", name: "AI product photoshoot", what: "A clean studio shot plus 4 lifestyle or model shots for every product. No studio needed.", once: 1500, unit: "product", pack: 50 },
-      { id: "market", icon: "shop", name: "Marketplace launch", what: "Amazon, Flipkart, Myntra or Meesho set up and managed. Stock and prices stay in sync with your store.", once: 75000, month: 15000, unit: "marketplace", pack: 1 },
+      { id: "market", icon: "shop", name: "Marketplace launch", what: "We open and run your seller account on Amazon, Flipkart, Myntra, Ajio, JioMart, Meesho or Nykaa. Priced per marketplace.", once: 75000, month: 15000, unit: "marketplace", pack: 1 },
       { id: "whatsapp", icon: "chat", name: "WhatsApp automation", what: "Order and COD confirmation, cart recovery and delivery updates, sent on WhatsApp by themselves.", once: 1 * LAKH, month: 15000 },
       { id: "ai", icon: "spark", name: "AI shopping assistant", what: "Answers your customers day and night, on your store and on WhatsApp, from your own catalogue.", once: 1.5 * LAKH, month: 20000 },
       { id: "app", icon: "phone", name: "Mobile app", what: "Your store as an Android and iPhone app, with push notifications.", once: 4 * LAKH, month: 25000 },
@@ -1145,7 +1380,7 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
     ],
     software: [
       { id: "inventory", icon: "boxes", name: "Inventory manager", what: "Stock across your store, warehouses and marketplaces in one place. Low-stock alerts and purchase orders.", once: 2 * LAKH, month: 20000 },
-      { id: "lister", icon: "layers", name: "Listing manager", what: "Create a product once and publish it to your store and every marketplace. Prices and stock stay in step.", once: 1.5 * LAKH, month: 15000 },
+      { id: "lister", icon: "layers", name: "Listing manager", what: "Listing management software. Add a product once and it goes to your store and every marketplace. Prices and stock stay in step.", once: 1.5 * LAKH, month: 15000 },
       { id: "tasks", icon: "check", name: "Task and team manager", what: "Boards, deadlines and reminders for your whole team, in one simple app.", once: 1.5 * LAKH, month: 15000 },
       { id: "dash", icon: "chart", name: "Sales dashboard", what: "Today's orders, sales, returns and what to ship, on one screen. A daily report on WhatsApp.", once: 1.5 * LAKH, month: 15000 },
       { id: "crm", icon: "users", name: "Customer CRM", what: "Every lead and repeat buyer in one place, with follow-up reminders so nobody is forgotten.", once: 1.5 * LAKH, month: 15000 },
@@ -1206,6 +1441,28 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
       return li;
     }
     Object.entries(GROUPS).forEach(([g, list]) => { const ul = $(`.tiles[data-group="${g}"]`); if (ul) list.forEach((o) => ul.append(tile(o))); });
+    // Motion: tiles rise in one after another, each step's line draws, the checklist ticks in, cards glow under the pointer.
+    $$(".tiles", planEl).forEach((ul) => { [...ul.children].forEach((li, i) => { li.style.setProperty("--i", i); follow(li, 5); }); seen(ul, () => ul.classList.add("tin"), "0px 0px -6% 0px"); });
+    $$(".step", planEl).forEach((s) => seen(s, () => s.classList.add("seen"), "0px 0px -12% 0px"));
+    const bcList = $(".bc-list", planEl), baseCard = $(".basecard", planEl), bcPrice = $(".bc-price b", planEl);
+    if (bcList) { [...bcList.children].forEach((li, i) => li.style.setProperty("--i", i)); seen(bcList, () => bcList.classList.add("go"), "0px 0px -15% 0px"); }
+    if (baseCard) follow(baseCard);
+    if (bcPrice && mo && /lakh/.test(bcPrice.textContent)) seen(bcPrice, () => {
+      // The base price counts up the first time you see it.
+      const end = bcPrice.textContent, top = parseFloat(end.replace(/[^\d.]/g, "")) || 0, t0 = performance.now();
+      const step = (now) => { const k = Math.min(1, (now - t0) / 1200), v = top * (1 - Math.pow(1 - k, 4)); bcPrice.textContent = k < 1 ? `₹${v.toFixed(1)} lakh` : end; if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    }, "0px 0px -20% 0px");
+    // A small celebration when something joins the plan: squares burst, the card pops, its price flies to the bar.
+    function added(o, el, e) {
+      if (!mo) return;
+      const r = el.getBoundingClientRect(), host = el.closest("[data-tile]");
+      burst(e.clientX || r.left + r.width / 2, e.clientY || r.top + r.height / 2);
+      if (host) host.animate(host === baseCard ? [{ scale: 1 }, { scale: 0.985 }, { scale: 1.012 }, { scale: 1 }] : [{ scale: 1 }, { scale: 0.96 }, { scale: 1.03 }, { scale: 1 }], { duration: 540, easing: "cubic-bezier(.16,1,.3,1)" });
+      if (!planBar.classList.contains("show")) return;
+      const q = o.pack || 1, once = (o.once || 0) * q, target = $(once ? "#sumOnce" : "#sumMonth");
+      fly((host && $(".t-price b", host)) || el, target, "+" + (once ? short(once) : short(o.month * q) + " a month"), () => bump(target));
+    }
     const presetBox = $("#presets");
     PRESETS.forEach((p, i) => { const b = document.createElement("button"); b.type = "button"; b.className = "preset"; b.dataset.preset = i; b.textContent = p.name; b.setAttribute("aria-pressed", "false"); presetBox.append(b); });
 
@@ -1231,8 +1488,8 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
       });
       const ls = lines(), t = totals(ls);
       $("#sumList").innerHTML = ls.length ? ls.map((l) => `<li><span>${l.label}</span><span class="amt"><b>${l.once ? (l.o.from ? "from " : "") + rupee(l.once) : rupee(l.month) + " a month"}</b>${l.once && l.month ? `+ ${rupee(l.month)} a month` : ""}</span><button type="button" data-remove="${l.o.id}" aria-label="Remove ${l.o.name}">×</button></li>`).join("") : `<li class="none">Nothing yet. Tap anything above to add it.</li>`;
-      $("#sumOnce").textContent = rupee(t.once) + (t.from ? "+" : "");
-      $("#sumMonth").textContent = rupee(t.month) + (t.from ? "+" : "");
+      roll($("#sumOnce"), t.once, t.from ? "+" : "");
+      roll($("#sumMonth"), t.month, t.from ? "+" : "");
       $("#pbCount").textContent = `${ls.length} item${ls.length === 1 ? "" : "s"}`;
       $$(".preset", presetBox).forEach((b) => {
         const want = PRESETS[b.dataset.preset].items, keys = Object.keys(want);
@@ -1241,9 +1498,12 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
     }
     function onClick(e) {
       const tg = e.target.closest("[data-toggle]"), st = e.target.closest("[data-step]"), pr = e.target.closest("[data-preset]"), rm = e.target.closest("[data-remove]");
-      if (tg) { const o = byId[tg.dataset.toggle]; if (picks.has(o.id)) picks.delete(o.id); else picks.set(o.id, o.pack || 1); }
+      if (tg) { const o = byId[tg.dataset.toggle]; if (picks.has(o.id)) picks.delete(o.id); else { picks.set(o.id, o.pack || 1); added(o, tg, e); } }
       else if (st) { const o = byId[st.dataset.for], q = (picks.get(o.id) || o.pack) + Number(st.dataset.step) * o.pack; if (q < o.pack) picks.delete(o.id); else picks.set(o.id, q); }
-      else if (pr) { picks.clear(); Object.entries(PRESETS[pr.dataset.preset].items).forEach(([k, v]) => picks.set(k, v)); }
+      else if (pr) {
+        picks.clear(); Object.entries(PRESETS[pr.dataset.preset].items).forEach(([k, v]) => picks.set(k, v));
+        if (mo) { const r = pr.getBoundingClientRect(); burst(e.clientX || r.left + r.width / 2, e.clientY || r.top + r.height / 2); setTimeout(() => { bump($("#sumOnce")); bump($("#sumMonth")); }, 420); }
+      }
       else if (rm) picks.delete(rm.dataset.remove);
       else return;
       draw();
@@ -1259,8 +1519,11 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
       const t = planText();
       if (!t) { openPanel(true); return; }
       extra = t; refresh(); openPanel(false);
-      document.getElementById("contact").scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
-      say("Your plan is in the message. Send it to us.");
+      const tt = totals(lines()), contact = document.getElementById("contact");
+      wipe(tt.once ? short(tt.once) + (tt.from ? "+" : "") : short(tt.month) + " a month",
+        (tt.once && tt.month ? `plus ${rupee(tt.month)} a month · ` : "") + "exact quote after a 20-minute call",
+        (covered) => { if (covered) jump(contact); else contact.scrollIntoView({ behavior: reduce ? "auto" : "smooth" }); });
+      say("Your plan is in the message. Send it for your exact quote.");
     });
 
     // The planBar follows you through the plan section only.
@@ -1274,6 +1537,74 @@ html.bar-on #unmade-switch{bottom:calc(var(--pb-h,84px) + 12px)}
     addEventListener("scroll", placeBar, { passive: true });
     addEventListener("resize", placeBar);
     draw(); placeBar();
+  }
+
+  /* ---------- extra motion: marquee, footer word, pointer square, listing explainer ---------- */
+  const mq = $(".marquee-track");
+  if (mq && mo && mq.getAnimations) {
+    // The marquee speeds up while you scroll, then settles.
+    let last = scrollY, v = 0, raf = 0;
+    const tick = () => {
+      v *= 0.9;
+      const a = mq.getAnimations()[0], moving = Math.abs(v) > 0.4;
+      if (a) a.playbackRate = moving ? 1 + Math.min(7, Math.abs(v) / 14) : 1;
+      raf = moving ? requestAnimationFrame(tick) : 0;
+    };
+    addEventListener("scroll", () => { const y = scrollY; v += y - last; last = y; if (!raf) raf = requestAnimationFrame(tick); }, { passive: true });
+  }
+  const fw = $(".foot-word");
+  if (fw && mo) {
+    // The footer word stretches out as it comes into view.
+    const stretch = () => {
+      const r = fw.getBoundingClientRect();
+      if (r.top > innerHeight || r.bottom < 0) return;
+      const k = Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * 0.55)));
+      fw.style.fontVariationSettings = `"wdth" ${(62 + 63 * k).toFixed(1)}`;
+    };
+    addEventListener("scroll", stretch, { passive: true }); stretch();
+  }
+  if (fine && mo) {
+    // A small square follows the pointer and opens up over anything you can press.
+    const c = document.createElement("i"); c.className = "cur"; c.setAttribute("aria-hidden", "true"); document.body.append(c);
+    let tx = 0, ty = 0, x = 0, y = 0, rot = 0, big = false, raf = 0;
+    const check = (el) => { const b = !!(el && el.closest && el.closest("a,button,summary,.tile,[role=tab]")); if (b !== big) { big = b; c.classList.toggle("big", b); } };
+    const loop = () => {
+      const want = big ? 45 : 0;
+      x += (tx - x) * 0.24; y += (ty - y) * 0.24; rot += (want - rot) * 0.2;
+      c.style.transform = `translate3d(${x.toFixed(1)}px,${y.toFixed(1)}px,0) rotate(${rot.toFixed(1)}deg)`;
+      raf = Math.abs(tx - x) + Math.abs(ty - y) + Math.abs(want - rot) > 0.3 ? requestAnimationFrame(loop) : 0;
+    };
+    addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse") return;
+      tx = e.clientX; ty = e.clientY;
+      if (!c.classList.contains("on")) { x = tx; y = ty; c.classList.add("on"); }
+      check(e.target);
+      if (!raf) raf = requestAnimationFrame(loop);
+    }, { passive: true });
+    // The page can move under a still pointer, so look again while scrolling.
+    addEventListener("scroll", () => { if (!c.classList.contains("on")) return; check(document.elementFromPoint(tx, ty)); if (!raf) raf = requestAnimationFrame(loop); }, { passive: true });
+    document.documentElement.addEventListener("pointerleave", () => c.classList.remove("on"));
+  }
+  const ex = $(".explain");
+  if (ex) {
+    // The six parts of a listing light up one by one, on the list and on the example card.
+    const parts = $$(".ex-parts li", ex), mk = $$(".ex-mkts li", ex), live = $("#exLive");
+    const hot = (name) => $$("[data-part]", ex).forEach((el) => el.classList.toggle("hot", el.dataset.part === name));
+    let pi = -1, mi = 0, hold = false, on = false;
+    parts.forEach((li) => {
+      li.addEventListener("pointerenter", () => { hold = true; hot(li.dataset.part); });
+      li.addEventListener("pointerleave", () => { hold = false; });
+    });
+    if (mo && parts.length && mk.length) {
+      new IntersectionObserver((es) => { on = es[0].isIntersecting; }).observe(ex);
+      setInterval(() => { if (!on || hold || document.hidden) return; pi = (pi + 1) % parts.length; hot(parts[pi].dataset.part); }, 1500);
+      setInterval(() => {
+        if (!on || document.hidden) return;
+        mk.forEach((li, k) => li.classList.toggle("on", k === mi));
+        if (live) live.textContent = mk[mi].dataset.as || mk[mi].textContent;
+        mi = (mi + 1) % mk.length;
+      }, 1300);
+    }
   }
 
   /* ---------- magnetic buttons ---------- */
